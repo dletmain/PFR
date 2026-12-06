@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# Data, features and weights are never committed
+/data/
+/datasets/
+/features/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
