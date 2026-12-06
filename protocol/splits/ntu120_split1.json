@@ -1,0 +1,509 @@
+{
+ "dataset": "NTU RGB+D 120",
+ "protocol": "additional class split 1: an encoder is trained on the training classes only and evaluated on the held-out classes; both are subsets of the 100 base classes of ntu120.json, the 20 novel classes are not used",
+ "class_id": "official action id (A<id>); class label k (0-based) is the k-th evaluation class in increasing id order",
+ "training_classes": [
+  {
+   "id": 2,
+   "code": "A2",
+   "name": "eat meal/snack"
+  },
+  {
+   "id": 3,
+   "code": "A3",
+   "name": "brushing teeth"
+  },
+  {
+   "id": 5,
+   "code": "A5",
+   "name": "drop"
+  },
+  {
+   "id": 6,
+   "code": "A6",
+   "name": "pickup"
+  },
+  {
+   "id": 8,
+   "code": "A8",
+   "name": "sitting down"
+  },
+  {
+   "id": 10,
+   "code": "A10",
+   "name": "clapping"
+  },
+  {
+   "id": 11,
+   "code": "A11",
+   "name": "reading"
+  },
+  {
+   "id": 12,
+   "code": "A12",
+   "name": "writing"
+  },
+  {
+   "id": 14,
+   "code": "A14",
+   "name": "wear jacket"
+  },
+  {
+   "id": 16,
+   "code": "A16",
+   "name": "wear a shoe"
+  },
+  {
+   "id": 18,
+   "code": "A18",
+   "name": "wear on glasses"
+  },
+  {
+   "id": 20,
+   "code": "A20",
+   "name": "put on a hat/cap"
+  },
+  {
+   "id": 22,
+   "code": "A22",
+   "name": "cheer up"
+  },
+  {
+   "id": 23,
+   "code": "A23",
+   "name": "hand waving"
+  },
+  {
+   "id": 24,
+   "code": "A24",
+   "name": "kicking something"
+  },
+  {
+   "id": 26,
+   "code": "A26",
+   "name": "hopping (one foot jumping)"
+  },
+  {
+   "id": 27,
+   "code": "A27",
+   "name": "jump up"
+  },
+  {
+   "id": 29,
+   "code": "A29",
+   "name": "playing with phone/tablet"
+  },
+  {
+   "id": 30,
+   "code": "A30",
+   "name": "typing on a keyboard"
+  },
+  {
+   "id": 32,
+   "code": "A32",
+   "name": "taking a selfie"
+  },
+  {
+   "id": 33,
+   "code": "A33",
+   "name": "check time (from watch)"
+  },
+  {
+   "id": 34,
+   "code": "A34",
+   "name": "rub two hands together"
+  },
+  {
+   "id": 36,
+   "code": "A36",
+   "name": "shake head"
+  },
+  {
+   "id": 38,
+   "code": "A38",
+   "name": "salute"
+  },
+  {
+   "id": 39,
+   "code": "A39",
+   "name": "put the palms together"
+  },
+  {
+   "id": 40,
+   "code": "A40",
+   "name": "cross hands in front (say stop)"
+  },
+  {
+   "id": 42,
+   "code": "A42",
+   "name": "staggering"
+  },
+  {
+   "id": 44,
+   "code": "A44",
+   "name": "touch head (headache)"
+  },
+  {
+   "id": 45,
+   "code": "A45",
+   "name": "touch chest (stomachache/heart pain)"
+  },
+  {
+   "id": 46,
+   "code": "A46",
+   "name": "touch back (backache)"
+  },
+  {
+   "id": 48,
+   "code": "A48",
+   "name": "nausea or vomiting condition"
+  },
+  {
+   "id": 51,
+   "code": "A51",
+   "name": "kicking other person"
+  },
+  {
+   "id": 52,
+   "code": "A52",
+   "name": "pushing other person"
+  },
+  {
+   "id": 54,
+   "code": "A54",
+   "name": "point finger at the other person"
+  },
+  {
+   "id": 58,
+   "code": "A58",
+   "name": "handshaking"
+  },
+  {
+   "id": 59,
+   "code": "A59",
+   "name": "walking towards each other"
+  },
+  {
+   "id": 60,
+   "code": "A60",
+   "name": "walking apart from each other"
+  },
+  {
+   "id": 62,
+   "code": "A62",
+   "name": "take off headphone"
+  },
+  {
+   "id": 63,
+   "code": "A63",
+   "name": "shoot at the basket"
+  },
+  {
+   "id": 65,
+   "code": "A65",
+   "name": "tennis bat swing"
+  },
+  {
+   "id": 66,
+   "code": "A66",
+   "name": "juggling table tennis balls"
+  },
+  {
+   "id": 68,
+   "code": "A68",
+   "name": "flick hair"
+  },
+  {
+   "id": 69,
+   "code": "A69",
+   "name": "thumb up"
+  },
+  {
+   "id": 70,
+   "code": "A70",
+   "name": "thumb down"
+  },
+  {
+   "id": 71,
+   "code": "A71",
+   "name": "make ok sign"
+  },
+  {
+   "id": 75,
+   "code": "A75",
+   "name": "cutting nails"
+  },
+  {
+   "id": 76,
+   "code": "A76",
+   "name": "cutting paper (using scissors)"
+  },
+  {
+   "id": 77,
+   "code": "A77",
+   "name": "snapping fingers"
+  },
+  {
+   "id": 78,
+   "code": "A78",
+   "name": "open bottle"
+  },
+  {
+   "id": 80,
+   "code": "A80",
+   "name": "squat down"
+  },
+  {
+   "id": 81,
+   "code": "A81",
+   "name": "toss a coin"
+  },
+  {
+   "id": 83,
+   "code": "A83",
+   "name": "ball up paper"
+  },
+  {
+   "id": 84,
+   "code": "A84",
+   "name": "play magic cube"
+  },
+  {
+   "id": 86,
+   "code": "A86",
+   "name": "apply cream on hand back"
+  },
+  {
+   "id": 87,
+   "code": "A87",
+   "name": "put on bag"
+  },
+  {
+   "id": 88,
+   "code": "A88",
+   "name": "take off bag"
+  },
+  {
+   "id": 89,
+   "code": "A89",
+   "name": "put something into a bag"
+  },
+  {
+   "id": 90,
+   "code": "A90",
+   "name": "take something out of a bag"
+  },
+  {
+   "id": 92,
+   "code": "A92",
+   "name": "move heavy objects"
+  },
+  {
+   "id": 93,
+   "code": "A93",
+   "name": "shake fist"
+  },
+  {
+   "id": 94,
+   "code": "A94",
+   "name": "throw up cap/hat"
+  },
+  {
+   "id": 95,
+   "code": "A95",
+   "name": "hands up (both hands)"
+  },
+  {
+   "id": 96,
+   "code": "A96",
+   "name": "cross arms"
+  },
+  {
+   "id": 98,
+   "code": "A98",
+   "name": "arm swings"
+  },
+  {
+   "id": 100,
+   "code": "A100",
+   "name": "butt kicks (kick backward)"
+  },
+  {
+   "id": 102,
+   "code": "A102",
+   "name": "side kick"
+  },
+  {
+   "id": 104,
+   "code": "A104",
+   "name": "stretch oneself"
+  },
+  {
+   "id": 105,
+   "code": "A105",
+   "name": "blow nose"
+  },
+  {
+   "id": 106,
+   "code": "A106",
+   "name": "hit other person with something"
+  },
+  {
+   "id": 107,
+   "code": "A107",
+   "name": "wield knife towards other person"
+  },
+  {
+   "id": 108,
+   "code": "A108",
+   "name": "knock over other person (hit with body)"
+  },
+  {
+   "id": 110,
+   "code": "A110",
+   "name": "shoot at other person with a gun"
+  },
+  {
+   "id": 111,
+   "code": "A111",
+   "name": "step on foot"
+  },
+  {
+   "id": 112,
+   "code": "A112",
+   "name": "high-five"
+  },
+  {
+   "id": 113,
+   "code": "A113",
+   "name": "cheers and drink"
+  },
+  {
+   "id": 114,
+   "code": "A114",
+   "name": "carry something with other person"
+  },
+  {
+   "id": 116,
+   "code": "A116",
+   "name": "follow other person"
+  },
+  {
+   "id": 118,
+   "code": "A118",
+   "name": "exchange things with other person"
+  },
+  {
+   "id": 119,
+   "code": "A119",
+   "name": "support somebody with hand"
+  },
+  {
+   "id": 120,
+   "code": "A120",
+   "name": "finger-guessing game (playing rock-paper-scissors)"
+  }
+ ],
+ "evaluation_classes": [
+  {
+   "id": 4,
+   "code": "A4",
+   "name": "brushing hair"
+  },
+  {
+   "id": 9,
+   "code": "A9",
+   "name": "standing up (from sitting position)"
+  },
+  {
+   "id": 15,
+   "code": "A15",
+   "name": "take off jacket"
+  },
+  {
+   "id": 17,
+   "code": "A17",
+   "name": "take off a shoe"
+  },
+  {
+   "id": 21,
+   "code": "A21",
+   "name": "take off a hat/cap"
+  },
+  {
+   "id": 28,
+   "code": "A28",
+   "name": "make a phone call/answer phone"
+  },
+  {
+   "id": 35,
+   "code": "A35",
+   "name": "nod head/bow"
+  },
+  {
+   "id": 41,
+   "code": "A41",
+   "name": "sneeze/cough"
+  },
+  {
+   "id": 47,
+   "code": "A47",
+   "name": "touch neck (neckache)"
+  },
+  {
+   "id": 50,
+   "code": "A50",
+   "name": "punching/slapping other person"
+  },
+  {
+   "id": 53,
+   "code": "A53",
+   "name": "pat on back of other person"
+  },
+  {
+   "id": 56,
+   "code": "A56",
+   "name": "giving something to other person"
+  },
+  {
+   "id": 57,
+   "code": "A57",
+   "name": "touch other person's pocket"
+  },
+  {
+   "id": 64,
+   "code": "A64",
+   "name": "bounce ball"
+  },
+  {
+   "id": 72,
+   "code": "A72",
+   "name": "make victory sign"
+  },
+  {
+   "id": 74,
+   "code": "A74",
+   "name": "counting money"
+  },
+  {
+   "id": 82,
+   "code": "A82",
+   "name": "fold paper"
+  },
+  {
+   "id": 99,
+   "code": "A99",
+   "name": "running on the spot"
+  },
+  {
+   "id": 101,
+   "code": "A101",
+   "name": "cross toe touch"
+  },
+  {
+   "id": 117,
+   "code": "A117",
+   "name": "whisper in other person's ear"
+  }
+ ]
+}

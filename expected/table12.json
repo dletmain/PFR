@@ -1,0 +1,480 @@
+{
+ "block": "table12",
+ "manuscript": "Table XII(b) and Section IV-F",
+ "description": "Table XII(b): gain of PT-MAP from PFR on class-stratified sub-pools of n samples (draw set subpool_n<n>, 40 exemplar draws per sub-pool size; the sub-pools themselves are not listed in this release) and on the full pool (repeated from Table III(a), where it is tested). The sub-pool cells are not tested. Table XII(a) (runtime and memory) is not part of this kit.",
+ "quantities": [
+  {
+   "id": "(b) NTU-120 | n = 1024 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/pool_size.csv",
+   "draw_sets": [
+    "subpool_n1024"
+   ],
+   "a": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.1877490039840652,
+    "ci95": [
+     -0.20760976611279847,
+     2.583107774080929
+    ],
+    "p": 0.09304016529182872,
+    "wins": 23,
+    "losses": 17,
+    "K": 40
+   }
+  },
+  {
+   "id": "(b) NTU-120 | n = 2048 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/pool_size.csv",
+   "draw_sets": [
+    "subpool_n2048"
+   ],
+   "a": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 3.178418803418802,
+    "ci95": [
+     1.7059886072362784,
+     4.650848999601325
+    ],
+    "p": 9.026169579063256e-05,
+    "wins": 34,
+    "losses": 6,
+    "K": 40
+   }
+  },
+  {
+   "id": "(b) NTU-120 | n = 4096 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/pool_size.csv",
+   "draw_sets": [
+    "subpool_n4096"
+   ],
+   "a": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 3.3486669937847573,
+    "ci95": [
+     2.1290333767086813,
+     4.568300610860833
+    ],
+    "p": 2.157987581158653e-06,
+    "wins": 36,
+    "losses": 4,
+    "K": 40
+   }
+  },
+  {
+   "id": "(b) NTU-120 | full pool | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 4.708806484224385,
+    "ci95": [
+     4.1976552819955275,
+     5.219957686453243
+    ],
+    "p": 2.8700844078811474e-36,
+    "wins": 117,
+    "losses": 3,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-60 | n = 1024 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/pool_size.csv",
+   "draw_sets": [
+    "subpool_n1024"
+   ],
+   "a": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.787475345167655,
+    "ci95": [
+     0.49127278915732764,
+     3.0836779011779827
+    ],
+    "p": 0.00812780553950609,
+    "wins": 39,
+    "losses": 1,
+    "K": 40
+   }
+  },
+  {
+   "id": "(b) NTU-60 | n = 2048 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/pool_size.csv",
+   "draw_sets": [
+    "subpool_n2048"
+   ],
+   "a": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.782793588485437,
+    "ci95": [
+     1.72518697280461,
+     1.8404002041662637
+    ],
+    "p": 9.589296328214062e-41,
+    "wins": 40,
+    "losses": 0,
+    "K": 40
+   }
+  },
+  {
+   "id": "(b) NTU-60 | n = 4096 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/pool_size.csv",
+   "draw_sets": [
+    "subpool_n4096"
+   ],
+   "a": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "subpool",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 2.8817914831130684,
+    "ci95": [
+     1.8314137606008565,
+     3.9321692056252804
+    ],
+    "p": 2.186840205029348e-06,
+    "wins": 40,
+    "losses": 0,
+    "K": 40
+   }
+  },
+  {
+   "id": "(b) NTU-60 | full pool | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 3.6296237055993927,
+    "ci95": [
+     2.6878829185071345,
+     4.571364492691651
+    ],
+    "p": 6.3566623880423565e-12,
+    "wins": 119,
+    "losses": 1,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) PKU s.-t. | n = 1024 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/pool_size.csv",
+   "draw_sets": [
+    "subpool_n1024"
+   ],
+   "a": {
+    "where": {
+     "block": "subpool",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "subpool",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 2.1490795529257074,
+    "ci95": [
+     1.1339907158780373,
+     3.1641683899733772
+    ],
+    "p": 0.0001166852909856535,
+    "wins": 32,
+    "losses": 8,
+    "K": 40
+   }
+  },
+  {
+   "id": "(b) PKU s.-t. | full pool | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 4.099361506055819,
+    "ci95": [
+     3.635503496207187,
+     4.56321951590445
+    ],
+    "p": 2.159646879834755e-44,
+    "wins": 219,
+    "losses": 21,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU off. | n = 1024 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/pool_size.csv",
+   "draw_sets": [
+    "subpool_n1024"
+   ],
+   "a": {
+    "where": {
+     "block": "subpool",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "subpool",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 4.659763313609467,
+    "ci95": [
+     3.4774453205687728,
+     5.842081306650162
+    ],
+    "p": 1.0321234140749238e-09,
+    "wins": 36,
+    "losses": 4,
+    "K": 40
+   }
+  },
+  {
+   "id": "(b) PKU off. | full pool | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 5.100875460768825,
+    "ci95": [
+     4.590467837366903,
+     5.611283084170747
+    ],
+    "p": 6.2428119768406196e-52,
+    "wins": 214,
+    "losses": 26,
+    "K": 240
+   }
+  }
+ ],
+ "families": []
+}

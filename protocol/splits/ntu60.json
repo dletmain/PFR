@@ -1,0 +1,57 @@
+{
+ "dataset": "NTU RGB+D 60",
+ "protocol": "one-shot split of the SkeletonX benchmark: 10 evaluation classes",
+ "class_id": "official action id (A<id>); class label k (0-based) is the k-th evaluation class in increasing id order",
+ "evaluation_classes": [
+  {
+   "id": 1,
+   "code": "A1",
+   "name": "drink water"
+  },
+  {
+   "id": 7,
+   "code": "A7",
+   "name": "throw"
+  },
+  {
+   "id": 13,
+   "code": "A13",
+   "name": "tear up paper"
+  },
+  {
+   "id": 19,
+   "code": "A19",
+   "name": "take off glasses"
+  },
+  {
+   "id": 25,
+   "code": "A25",
+   "name": "reach into pocket"
+  },
+  {
+   "id": 31,
+   "code": "A31",
+   "name": "pointing to something with finger"
+  },
+  {
+   "id": 37,
+   "code": "A37",
+   "name": "wipe face"
+  },
+  {
+   "id": 43,
+   "code": "A43",
+   "name": "falling"
+  },
+  {
+   "id": 49,
+   "code": "A49",
+   "name": "use a fan (with hand or paper)/feeling warm"
+  },
+  {
+   "id": 55,
+   "code": "A55",
+   "name": "hugging other person"
+  }
+ ]
+}

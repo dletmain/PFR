@@ -1,0 +1,555 @@
+{
+ "block": "table04",
+ "manuscript": "Table IV(b) and Section IV-B",
+ "description": "Table IV(b): the official fixed-exemplar protocol (draw set official, one draw; every pool row is a query) with the official checkpoints: accuracy of NN and PT-MAP without PFR (w/o) and of PT-MAP with PFR for each of the seeds 0-2 of PFR. Text of Section IV-B: on PKU-MMD II, PT-MAP with PFR minus PT-MAP without PFR and minus NN, per seed, and PT-MAP minus NN without PFR. Table IV(a) quotes published results and is not part of this kit. The other classifiers are in Table XV(b) (block table15).",
+ "quantities": [
+  {
+   "id": "(b) NTU-120 | NN | w/o",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "value": 69.07630522088354
+   }
+  },
+  {
+   "id": "(b) NTU-120 | PT-MAP | w/o",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "value": 79.84041428873388
+   }
+  },
+  {
+   "id": "(b) NTU-120 | PT-MAP | PFR seed 0",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "0"
+    }
+   },
+   "expected": {
+    "value": 90.83703233988587
+   }
+  },
+  {
+   "id": "(b) NTU-120 | PT-MAP | PFR seed 1",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "1"
+    }
+   },
+   "expected": {
+    "value": 90.74719932361023
+   }
+  },
+  {
+   "id": "(b) NTU-120 | PT-MAP | PFR seed 2",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "2"
+    }
+   },
+   "expected": {
+    "value": 90.67321919255971
+   }
+  },
+  {
+   "id": "(b) NTU-60 official NTU-60 checkpoint | NN | w/o",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu60",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "value": 83.2126118449084
+   }
+  },
+  {
+   "id": "(b) NTU-60 official NTU-60 checkpoint | PT-MAP | w/o",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu60",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "value": 92.5862803579037
+   }
+  },
+  {
+   "id": "(b) NTU-60 official NTU-60 checkpoint | PT-MAP | PFR seed 0",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu60",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "0"
+    }
+   },
+   "expected": {
+    "value": 95.73924158500213
+   }
+  },
+  {
+   "id": "(b) NTU-60 official NTU-60 checkpoint | PT-MAP | PFR seed 1",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu60",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "1"
+    }
+   },
+   "expected": {
+    "value": 95.5901150404772
+   }
+  },
+  {
+   "id": "(b) NTU-60 official NTU-60 checkpoint | PT-MAP | PFR seed 2",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu60",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "2"
+    }
+   },
+   "expected": {
+    "value": 95.64337452066468
+   }
+  },
+  {
+   "id": "(b) PKU off. | NN | w/o",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "value": 38.28032979976443
+   }
+  },
+  {
+   "id": "(b) PKU off. | PT-MAP | w/o",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "value": 36.160188457008246
+   }
+  },
+  {
+   "id": "(b) PKU off. | PT-MAP | PFR seed 0",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "0"
+    }
+   },
+   "expected": {
+    "value": 45.46525323910483
+   }
+  },
+  {
+   "id": "(b) PKU off. | PT-MAP | PFR seed 1",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "1"
+    }
+   },
+   "expected": {
+    "value": 42.93286219081272
+   }
+  },
+  {
+   "id": "(b) PKU off. | PT-MAP | PFR seed 2",
+   "kind": "value",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "2"
+    }
+   },
+   "expected": {
+    "value": 45.40636042402827
+   }
+  },
+  {
+   "id": "text | PKU off. | PT-MAP w/o - NN w/o",
+   "kind": "difference",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "value": -2.120141342756182
+   }
+  },
+  {
+   "id": "text | PKU off. | PT-MAP PFR seed 0 - PT-MAP w/o",
+   "kind": "difference",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "0"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "value": 9.305064782096583
+   }
+  },
+  {
+   "id": "text | PKU off. | PT-MAP PFR seed 0 - NN w/o",
+   "kind": "difference",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "0"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "value": 7.184923439340402
+   }
+  },
+  {
+   "id": "text | PKU off. | PT-MAP PFR seed 1 - PT-MAP w/o",
+   "kind": "difference",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "1"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "value": 6.772673733804474
+   }
+  },
+  {
+   "id": "text | PKU off. | PT-MAP PFR seed 1 - NN w/o",
+   "kind": "difference",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "1"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "value": 4.652532391048291
+   }
+  },
+  {
+   "id": "text | PKU off. | PT-MAP PFR seed 2 - PT-MAP w/o",
+   "kind": "difference",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "2"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "value": 9.246171967020022
+   }
+  },
+  {
+   "id": "text | PKU off. | PT-MAP PFR seed 2 - NN w/o",
+   "kind": "difference",
+   "csv": "per_draw/official_protocol.csv",
+   "draw_sets": [
+    "official"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "seed": "2"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "value": 7.126030624263841
+   }
+  }
+ ],
+ "families": []
+}

@@ -1,0 +1,173 @@
+{
+ "dataset": "PKU-MMD Part II",
+ "protocol": "one-shot split of the SkeletonX benchmark: 31 base classes, 10 novel (evaluation) classes; Part II contains 41 of the 51 PKU-MMD actions",
+ "class_id": "official PKU-MMD action id (1..51); within an evaluation pool, class label k (0-based) is the k-th novel class in increasing id order",
+ "base_classes": [
+  {
+   "id": 1,
+   "name": "bow"
+  },
+  {
+   "id": 2,
+   "name": "brushing hair"
+  },
+  {
+   "id": 3,
+   "name": "brushing teeth"
+  },
+  {
+   "id": 4,
+   "name": "check time (from watch)"
+  },
+  {
+   "id": 6,
+   "name": "clapping"
+  },
+  {
+   "id": 7,
+   "name": "cross hands in front (say stop)"
+  },
+  {
+   "id": 8,
+   "name": "drink water"
+  },
+  {
+   "id": 9,
+   "name": "drop"
+  },
+  {
+   "id": 11,
+   "name": "falling"
+  },
+  {
+   "id": 13,
+   "name": "hand waving"
+  },
+  {
+   "id": 17,
+   "name": "jump up"
+  },
+  {
+   "id": 19,
+   "name": "kicking something"
+  },
+  {
+   "id": 22,
+   "name": "pickup"
+  },
+  {
+   "id": 23,
+   "name": "playing with phone/tablet"
+  },
+  {
+   "id": 28,
+   "name": "put on a hat/cap"
+  },
+  {
+   "id": 31,
+   "name": "rub two hands together"
+  },
+  {
+   "id": 32,
+   "name": "salute"
+  },
+  {
+   "id": 33,
+   "name": "sitting down"
+  },
+  {
+   "id": 34,
+   "name": "standing up"
+  },
+  {
+   "id": 36,
+   "name": "take off glasses"
+  },
+  {
+   "id": 37,
+   "name": "take off jacket"
+  },
+  {
+   "id": 39,
+   "name": "taking a selfie"
+  },
+  {
+   "id": 41,
+   "name": "throw"
+  },
+  {
+   "id": 42,
+   "name": "touch back (backache)"
+  },
+  {
+   "id": 43,
+   "name": "touch chest (stomachache/heart pain)"
+  },
+  {
+   "id": 44,
+   "name": "touch head (headache)"
+  },
+  {
+   "id": 46,
+   "name": "typing on a keyboard"
+  },
+  {
+   "id": 47,
+   "name": "use a fan (with hand or paper)/feeling warm"
+  },
+  {
+   "id": 48,
+   "name": "wear jacket"
+  },
+  {
+   "id": 49,
+   "name": "wear on glasses"
+  },
+  {
+   "id": 51,
+   "name": "writing"
+  }
+ ],
+ "novel_classes": [
+  {
+   "id": 5,
+   "name": "cheer up"
+  },
+  {
+   "id": 10,
+   "name": "eat meal/snack"
+  },
+  {
+   "id": 15,
+   "name": "hopping (one foot jumping)"
+  },
+  {
+   "id": 20,
+   "name": "make a phone call/answer phone"
+  },
+  {
+   "id": 25,
+   "name": "pointing to something with finger"
+  },
+  {
+   "id": 30,
+   "name": "reading"
+  },
+  {
+   "id": 35,
+   "name": "take off a hat/cap"
+  },
+  {
+   "id": 40,
+   "name": "tear up paper"
+  },
+  {
+   "id": 45,
+   "name": "touch neck (neckache)"
+  },
+  {
+   "id": 50,
+   "name": "wipe face"
+  }
+ ]
+}

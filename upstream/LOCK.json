@@ -1,0 +1,6 @@
+{
+ "description": "Third-party repository used at run time, pinned to the commit used in the manuscript. upstream/fetch.py clones it into a directory outside this repository; nothing from it is distributed here (THIRD_PARTY_NOTICES.md).",
+ "repositories": {
+  "SkeletonX": {"url": "https://github.com/zzysteve/SkeletonX", "commit": "958e3741ee6788775cc72df2a93d592b16755c8f", "license_file": "LICENSE", "python_path": [""], "used_for": "official CTR-GCN checkpoints, TCA-GCN and ST-GCN models, data preparation and feature extraction"}
+ }
+}

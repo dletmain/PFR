@@ -1,0 +1,101 @@
+{
+ "description": "Table I: geometry of the evaluation pool at three stages: raw (encoder features), intermediate (the features of the middle rows of Table I) and PFR (seed 0). effective_rank: exp(H) of the covariance spectrum of the l2-normalised pool features. k_occurrence_skewness: skewness (biased estimator) of the number of times each pool row is among the 10 nearest neighbours (cosine similarity, self excluded) of the other rows. nn10_same_class_rate: fraction of the 10 nearest neighbours that share the row's class; a diagnostic that uses the true labels, which PFR does not use.",
+ "settings": [
+  {
+   "setting": "ntu120",
+   "encoder": "ctrgcn_official_ntu120",
+   "pool_rows": 18924,
+   "classes": 20,
+   "stages": {
+    "raw": {
+     "effective_rank": 54.12289672159054,
+     "k_occurrence_skewness": 2.0892794809197826,
+     "nn10_same_class_rate": 0.8897167617839781
+    },
+    "intermediate": {
+     "effective_rank": 184.2607099125646,
+     "k_occurrence_skewness": 1.964404505597925,
+     "nn10_same_class_rate": 0.8795920524202071
+    },
+    "PFR": {
+     "effective_rank": 115.22971229200495,
+     "k_occurrence_skewness": 1.6006261032104705,
+     "nn10_same_class_rate": 0.9034559289790742,
+     "seed": 0
+    }
+   }
+  },
+  {
+   "setting": "ntu60",
+   "encoder": "ctrgcn_official_ntu120",
+   "pool_rows": 9388,
+   "classes": 10,
+   "stages": {
+    "raw": {
+     "effective_rank": 48.891012540379,
+     "k_occurrence_skewness": 2.091296728911218,
+     "nn10_same_class_rate": 0.9498189177673626
+    },
+    "intermediate": {
+     "effective_rank": 167.83630779416652,
+     "k_occurrence_skewness": 1.8651561271585229,
+     "nn10_same_class_rate": 0.9466340008521517
+    },
+    "PFR": {
+     "effective_rank": 105.17191200810883,
+     "k_occurrence_skewness": 1.2099296309080667,
+     "nn10_same_class_rate": 0.9588623775031956,
+     "seed": 0
+    }
+   }
+  },
+  {
+   "setting": "pkummd2",
+   "encoder": "ctrgcn_pkummd2_base31",
+   "pool_rows": 1698,
+   "classes": 10,
+   "stages": {
+    "raw": {
+     "effective_rank": 44.69644710384719,
+     "k_occurrence_skewness": 1.1746159369649767,
+     "nn10_same_class_rate": 0.48392226148409895
+    },
+    "intermediate": {
+     "effective_rank": 166.80487541795986,
+     "k_occurrence_skewness": 0.7679013774268685,
+     "nn10_same_class_rate": 0.5053003533568905
+    },
+    "PFR": {
+     "effective_rank": 100.37069365542821,
+     "k_occurrence_skewness": 0.3765291349483982,
+     "nn10_same_class_rate": 0.5076560659599529,
+     "seed": 0
+    }
+   }
+  },
+  {
+   "setting": "pkummd2",
+   "encoder": "ctrgcn_official_pkummd2",
+   "pool_rows": 1698,
+   "classes": 10,
+   "stages": {
+    "raw": {
+     "effective_rank": 36.56618440919134,
+     "k_occurrence_skewness": 1.6704686382172642,
+     "nn10_same_class_rate": 0.563545347467609
+    },
+    "intermediate": {
+     "effective_rank": 166.76388250569153,
+     "k_occurrence_skewness": 0.7847851245573004,
+     "nn10_same_class_rate": 0.5615429917550059
+    },
+    "PFR": {
+     "effective_rank": 97.48024148180211,
+     "k_occurrence_skewness": 0.4057383675319415,
+     "nn10_same_class_rate": 0.5778563015312131,
+     "seed": 0
+    }
+   }
+  }
+ ]
+}

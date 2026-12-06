@@ -1,0 +1,3061 @@
+{
+ "block": "fig3",
+ "manuscript": "Fig. 3 and Section IV-D",
+ "description": "Fig. 3: mean per-class accuracy (column bacc) on the nested sub-pools at the six imbalance levels (draw sets imbalance_level0 to imbalance_level5; 60 draws per level on PKU-MMD II, 40 on each NTU setting). Top: PT-MAP without (w/o) and with PFR and NN without PFR, mean with the 95% t-interval of the mean; bottom: gain of PT-MAP from PFR. Holm families: the 12 levels of the two PKU-MMD II settings, and the 12 levels of the two NTU settings. The differences to NN are in Table XV(c) (block table15).",
+ "quantities": [
+  {
+   "id": "PKU s.-t. | level 0 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 36.92825370156288,
+    "ci95": [
+     35.54292214475059,
+     38.31358525837517
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 0 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 41.257042125180526,
+    "ci95": [
+     39.71125743374446,
+     42.802826816616594
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 0 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 33.58970601850488,
+    "ci95": [
+     32.27557082612254,
+     34.903841210887215
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 0 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 4.328788423617636,
+    "ci95": [
+     3.062904744788259,
+     5.594672102447014
+    ],
+    "p": 4.994428953578854e-09,
+    "wins": 48,
+    "losses": 12,
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 1 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 37.35992686594217,
+    "ci95": [
+     36.02832612511013,
+     38.691527606774216
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 1 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 40.18712752330542,
+    "ci95": [
+     38.46386452980561,
+     41.91039051680523
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 1 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 34.01345512685159,
+    "ci95": [
+     32.650490102818075,
+     35.3764201508851
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 1 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 2.827200657363248,
+    "ci95": [
+     1.374649130319907,
+     4.27975218440659
+    ],
+    "p": 0.00025329566399251777,
+    "wins": 41,
+    "losses": 19,
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 2 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 35.92293019064014,
+    "ci95": [
+     34.314228167934445,
+     37.53163221334583
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 2 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 40.3250849534026,
+    "ci95": [
+     38.60922538311214,
+     42.040944523693064
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 2 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 34.34331667763027,
+    "ci95": [
+     33.19419762365744,
+     35.4924357316031
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 2 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 4.402154762762468,
+    "ci95": [
+     2.9964484691609705,
+     5.807861056363965
+    ],
+    "p": 4.65344110907329e-08,
+    "wins": 47,
+    "losses": 13,
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 3 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 34.46266620556123,
+    "ci95": [
+     32.80006233833513,
+     36.12527007278732
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 3 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 39.32577195805524,
+    "ci95": [
+     37.736497862077954,
+     40.91504605403253
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 3 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 33.895054748439364,
+    "ci95": [
+     32.48064662077012,
+     35.309462876108604
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 3 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 4.863105752494012,
+    "ci95": [
+     3.4910696671317574,
+     6.235141837856267
+    ],
+    "p": 1.886948950716891e-09,
+    "wins": 49,
+    "losses": 11,
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 4 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 35.520681190625346,
+    "ci95": [
+     34.13105254940433,
+     36.91030983184636
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 4 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 40.27471676319718,
+    "ci95": [
+     38.6040002927278,
+     41.94543323366657
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 4 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 35.914384297969974,
+    "ci95": [
+     34.79017687984756,
+     37.03859171609239
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 4 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 4.754035572571838,
+    "ci95": [
+     3.2593954184930762,
+     6.2486757266506
+    ],
+    "p": 3.186315395949603e-08,
+    "wins": 48,
+    "losses": 12,
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 5 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.66230010163012,
+    "ci95": [
+     32.3312313800237,
+     34.993368823236544
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 5 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 37.5047074363352,
+    "ci95": [
+     36.06305033193341,
+     38.946364540736994
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 5 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 35.26229889490445,
+    "ci95": [
+     33.93412886655066,
+     36.590468923258236
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU s.-t. | level 5 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 3.8424073347050856,
+    "ci95": [
+     2.6724116600166257,
+     5.012403009393545
+    ],
+    "p": 1.4311840711359655e-08,
+    "wins": 46,
+    "losses": 14,
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 0 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 43.17125817325673,
+    "ci95": [
+     41.7039831350054,
+     44.63853321150806
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 0 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 46.62617386718912,
+    "ci95": [
+     45.190111336702984,
+     48.06223639767525
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 0 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 40.35703875072652,
+    "ci95": [
+     38.945684348918896,
+     41.76839315253414
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 0 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 3.4549156939323806,
+    "ci95": [
+     1.9979273840821754,
+     4.911904003782586
+    ],
+    "p": 1.3670906137569985e-05,
+    "wins": 46,
+    "losses": 14,
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 1 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 41.404716068133624,
+    "ci95": [
+     39.84340384263996,
+     42.96602829362729
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 1 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 45.830375507376026,
+    "ci95": [
+     44.28255021436082,
+     47.378200800391234
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 1 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 40.86011624934334,
+    "ci95": [
+     39.364929337799424,
+     42.35530316088726
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 1 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 4.425659439242401,
+    "ci95": [
+     3.16397036685046,
+     5.687348511634342
+    ],
+    "p": 2.512813685102125e-09,
+    "wins": 50,
+    "losses": 10,
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 2 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 40.54755173232412,
+    "ci95": [
+     38.92208185080413,
+     42.173021613844114
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 2 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 46.091054875171366,
+    "ci95": [
+     44.45499687344504,
+     47.72711287689769
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 2 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 40.875629210468475,
+    "ci95": [
+     39.64901657898263,
+     42.10224184195432
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 2 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 5.543503142847233,
+    "ci95": [
+     4.104232959967469,
+     6.982773325726997
+    ],
+    "p": 1.7141842326345864e-10,
+    "wins": 50,
+    "losses": 10,
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 3 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 38.69815399320784,
+    "ci95": [
+     37.157583640332014,
+     40.238724346083664
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 3 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 44.58425755975593,
+    "ci95": [
+     43.02112054213717,
+     46.1473945773747
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 3 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 40.239210686356515,
+    "ci95": [
+     38.95133055972057,
+     41.52709081299246
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 3 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 5.88610356654809,
+    "ci95": [
+     4.4151133993174625,
+     7.357093733778717
+    ],
+    "p": 5.326819202616092e-11,
+    "wins": 51,
+    "losses": 9,
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 4 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 38.37732114935673,
+    "ci95": [
+     37.06011812750985,
+     39.69452417120361
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 4 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 43.93994941949241,
+    "ci95": [
+     42.18726750198682,
+     45.692631336998
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 4 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 42.06841515713316,
+    "ci95": [
+     40.566255067704425,
+     43.570575246561894
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 4 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 5.562628270135673,
+    "ci95": [
+     4.339860434617586,
+     6.78539610565376
+    ],
+    "p": 7.698858512827806e-13,
+    "wins": 53,
+    "losses": 7,
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 5 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 35.91639809967043,
+    "ci95": [
+     34.68813859862694,
+     37.14465760071392
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 5 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 42.14682345024919,
+    "ci95": [
+     40.526539549583106,
+     43.76710735091527
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 5 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 40.98314022619965,
+    "ci95": [
+     39.561178738649424,
+     42.40510171374988
+    ],
+    "K": 60
+   }
+  },
+  {
+   "id": "PKU off. | level 5 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 6.230425350578764,
+    "ci95": [
+     4.707919823719523,
+     7.752930877438004
+    ],
+    "p": 2.6280283990146254e-11,
+    "wins": 54,
+    "losses": 6,
+    "K": 60
+   }
+  },
+  {
+   "id": "NTU-60 | level 0 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.39398280802293,
+    "ci95": [
+     90.50070899551591,
+     94.28725662052994
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 0 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 95.94603629417384,
+    "ci95": [
+     95.58398676754176,
+     96.30808582080591
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 0 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 76.5,
+    "ci95": [
+     74.96888118119404,
+     78.03111881880596
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 0 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 3.5520534861509008,
+    "ci95": [
+     1.92968254499541,
+     5.174424427306391
+    ],
+    "p": 7.453312560906125e-05,
+    "wins": 40,
+    "losses": 0,
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 1 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 89.47508390852397,
+    "ci95": [
+     87.95657894659877,
+     90.99358887044917
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 1 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 93.5473076108707,
+    "ci95": [
+     92.30306019452324,
+     94.79155502721817
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 1 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 75.71315779480828,
+    "ci95": [
+     74.12795389740883,
+     77.29836169220773
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 1 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 4.072223702346733,
+    "ci95": [
+     3.1989376841252053,
+     4.9455097205682605
+    ],
+    "p": 1.3051052048216498e-11,
+    "wins": 40,
+    "losses": 0,
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 2 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 85.58535615587553,
+    "ci95": [
+     83.73417157701236,
+     87.4365407347387
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 2 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 91.65665823178942,
+    "ci95": [
+     90.40227702810125,
+     92.91103943547759
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 2 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 77.75256993934724,
+    "ci95": [
+     76.06947706832315,
+     79.43566281037133
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 2 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 6.071302075913893,
+    "ci95": [
+     4.639557525424473,
+     7.5030466264033135
+    ],
+    "p": 1.635563521185215e-10,
+    "wins": 38,
+    "losses": 2,
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 3 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 81.67587111019972,
+    "ci95": [
+     79.87410456196781,
+     83.47763765843163
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 3 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 88.97347631472951,
+    "ci95": [
+     87.54492597564095,
+     90.40202665381807
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 3 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 75.12406446988795,
+    "ci95": [
+     73.36126432140321,
+     76.8868646183727
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 3 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 7.297605204529776,
+    "ci95": [
+     5.7090246811853955,
+     8.886185727874157
+    ],
+    "p": 1.9636024882590875e-11,
+    "wins": 37,
+    "losses": 3,
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 4 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 76.27905177444556,
+    "ci95": [
+     74.37209671828664,
+     78.18600683060448
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 4 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 86.67050979952454,
+    "ci95": [
+     85.01384823638404,
+     88.32717136266504
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 4 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 77.0499001896161,
+    "ci95": [
+     75.34494098969563,
+     78.75485938953656
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 4 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 10.391458025078974,
+    "ci95": [
+     8.47084467538729,
+     12.312071374770657
+    ],
+    "p": 1.8726588132999427e-13,
+    "wins": 37,
+    "losses": 3,
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 5 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 69.52334122882185,
+    "ci95": [
+     67.50286147720793,
+     71.54382098043577
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 5 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 85.02361250458647,
+    "ci95": [
+     83.37138073060426,
+     86.67584427856868
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 5 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 77.04186779793905,
+    "ci95": [
+     75.4831071342024,
+     78.6006284616757
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-60 | level 5 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 15.500271275764629,
+    "ci95": [
+     13.571782358893905,
+     17.42876019263535
+    ],
+    "p": 5.769046784877035e-19,
+    "wins": 40,
+    "losses": 0,
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 0 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 82.55265042979943,
+    "ci95": [
+     80.82170647960412,
+     84.28359437999474
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 0 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 86.4757640878701,
+    "ci95": [
+     85.06876720146062,
+     87.88276097427959
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 0 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 66.02148997134671,
+    "ci95": [
+     64.77798999046132,
+     67.2649899522321
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 0 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level0"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 3.9231136580706796,
+    "ci95": [
+     2.700380970268161,
+     5.145846345873198
+    ],
+    "p": 1.0831630986807306e-07,
+    "wins": 36,
+    "losses": 4,
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 1 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 76.80765421625024,
+    "ci95": [
+     75.79538366042088,
+     77.8199247720796
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 1 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 84.73884279703789,
+    "ci95": [
+     83.62661886066957,
+     85.85106673340621
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 1 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 66.36881933151555,
+    "ci95": [
+     65.04318406223143,
+     67.69445460079967
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 1 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level1"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 7.931188580787639,
+    "ci95": [
+     6.76072042663232,
+     9.101656734942958
+    ],
+    "p": 1.7028785214739628e-16,
+    "wins": 39,
+    "losses": 1,
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 2 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 71.35734740078681,
+    "ci95": [
+     69.98387728223733,
+     72.73081751933628
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 2 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 81.94424863998704,
+    "ci95": [
+     80.60970652669438,
+     83.2787907532797
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 2 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 67.30971514662627,
+    "ci95": [
+     66.11894584163574,
+     68.50048445161681
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 2 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level2"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 10.586901239200245,
+    "ci95": [
+     9.42028765069749,
+     11.753514827702999
+    ],
+    "p": 8.655861111148338e-21,
+    "wins": 40,
+    "losses": 0,
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 3 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 65.40822300105806,
+    "ci95": [
+     64.22881383488658,
+     66.58763216722954
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 3 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 77.92324059204891,
+    "ci95": [
+     76.45821891355169,
+     79.38826227054614
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 3 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 66.28430997175914,
+    "ci95": [
+     65.14588314198572,
+     67.42273680153257
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 3 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level3"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 12.515017590990851,
+    "ci95": [
+     10.968308395310393,
+     14.06172678667131
+    ],
+    "p": 4.592933797866357e-19,
+    "wins": 40,
+    "losses": 0,
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 4 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 59.7469921503588,
+    "ci95": [
+     58.33652663866692,
+     61.15745766205068
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 4 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 72.60141542257931,
+    "ci95": [
+     71.16492432153669,
+     74.03790652362193
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 4 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 66.72319074494003,
+    "ci95": [
+     65.64099150345285,
+     67.8053899864272
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 4 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level4"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 12.85442327222051,
+    "ci95": [
+     11.3584183772999,
+     14.35042816714112
+    ],
+    "p": 5.809091692075326e-20,
+    "wins": 40,
+    "losses": 0,
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 5 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 55.05501676592371,
+    "ci95": [
+     53.791279765323836,
+     56.318753766523585
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 5 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 68.98779401496371,
+    "ci95": [
+     67.67576788353077,
+     70.29982014639666
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 5 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 66.87640182124107,
+    "ci95": [
+     65.80137437752914,
+     67.951429264953
+    ],
+    "K": 40
+   }
+  },
+  {
+   "id": "NTU-120 | level 5 | PT-MAP PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/imbalance.csv",
+   "draw_sets": [
+    "imbalance_level5"
+   ],
+   "column": "bacc",
+   "a": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "ladder",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 13.93277724904,
+    "ci95": [
+     12.44757762487297,
+     15.417976873207031
+    ],
+    "p": 2.694689182519327e-21,
+    "wins": 40,
+    "losses": 0,
+    "K": 40
+   }
+  }
+ ],
+ "families": [
+  {
+   "name": "PKU-MMD II levels",
+   "members": [
+    "PKU s.-t. | level 0 | PT-MAP PFR - w/o",
+    "PKU s.-t. | level 1 | PT-MAP PFR - w/o",
+    "PKU s.-t. | level 2 | PT-MAP PFR - w/o",
+    "PKU s.-t. | level 3 | PT-MAP PFR - w/o",
+    "PKU s.-t. | level 4 | PT-MAP PFR - w/o",
+    "PKU s.-t. | level 5 | PT-MAP PFR - w/o",
+    "PKU off. | level 0 | PT-MAP PFR - w/o",
+    "PKU off. | level 1 | PT-MAP PFR - w/o",
+    "PKU off. | level 2 | PT-MAP PFR - w/o",
+    "PKU off. | level 3 | PT-MAP PFR - w/o",
+    "PKU off. | level 4 | PT-MAP PFR - w/o",
+    "PKU off. | level 5 | PT-MAP PFR - w/o"
+   ],
+   "expected": {
+    "decisions": {
+     "PKU s.-t. | level 0 | PT-MAP PFR - w/o": [
+      2.9966573721473123e-08,
+      "positive"
+     ],
+     "PKU s.-t. | level 1 | PT-MAP PFR - w/o": [
+      0.00025329566399251777,
+      "positive"
+     ],
+     "PKU s.-t. | level 2 | PT-MAP PFR - w/o": [
+      1.396032332721987e-07,
+      "positive"
+     ],
+     "PKU s.-t. | level 3 | PT-MAP PFR - w/o": [
+      1.5095591605735128e-08,
+      "positive"
+     ],
+     "PKU s.-t. | level 4 | PT-MAP PFR - w/o": [
+      1.2745261583798412e-07,
+      "positive"
+     ],
+     "PKU s.-t. | level 5 | PT-MAP PFR - w/o": [
+      7.155920355679828e-08,
+      "positive"
+     ],
+     "PKU off. | level 0 | PT-MAP PFR - w/o": [
+      2.734181227513997e-05,
+      "positive"
+     ],
+     "PKU off. | level 1 | PT-MAP PFR - w/o": [
+      1.7589695795714873e-08,
+      "positive"
+     ],
+     "PKU off. | level 2 | PT-MAP PFR - w/o": [
+      1.5427658093711279e-09,
+      "positive"
+     ],
+     "PKU off. | level 3 | PT-MAP PFR - w/o": [
+      5.326819202616092e-10,
+      "positive"
+     ],
+     "PKU off. | level 4 | PT-MAP PFR - w/o": [
+      9.238630215393367e-12,
+      "positive"
+     ],
+     "PKU off. | level 5 | PT-MAP PFR - w/o": [
+      2.890831238916088e-10,
+      "positive"
+     ]
+    },
+    "counts": {
+     "positive": 12,
+     "n.s.": 0,
+     "negative": 0
+    }
+   }
+  },
+  {
+   "name": "NTU levels",
+   "members": [
+    "NTU-60 | level 0 | PT-MAP PFR - w/o",
+    "NTU-60 | level 1 | PT-MAP PFR - w/o",
+    "NTU-60 | level 2 | PT-MAP PFR - w/o",
+    "NTU-60 | level 3 | PT-MAP PFR - w/o",
+    "NTU-60 | level 4 | PT-MAP PFR - w/o",
+    "NTU-60 | level 5 | PT-MAP PFR - w/o",
+    "NTU-120 | level 0 | PT-MAP PFR - w/o",
+    "NTU-120 | level 1 | PT-MAP PFR - w/o",
+    "NTU-120 | level 2 | PT-MAP PFR - w/o",
+    "NTU-120 | level 3 | PT-MAP PFR - w/o",
+    "NTU-120 | level 4 | PT-MAP PFR - w/o",
+    "NTU-120 | level 5 | PT-MAP PFR - w/o"
+   ],
+   "expected": {
+    "decisions": {
+     "NTU-60 | level 0 | PT-MAP PFR - w/o": [
+      7.453312560906125e-05,
+      "positive"
+     ],
+     "NTU-60 | level 1 | PT-MAP PFR - w/o": [
+      6.52552602410825e-11,
+      "positive"
+     ],
+     "NTU-60 | level 2 | PT-MAP PFR - w/o": [
+      4.906690563555645e-10,
+      "positive"
+     ],
+     "NTU-60 | level 3 | PT-MAP PFR - w/o": [
+      7.85440995303635e-11,
+      "positive"
+     ],
+     "NTU-60 | level 4 | PT-MAP PFR - w/o": [
+      1.1235952879799656e-12,
+      "positive"
+     ],
+     "NTU-60 | level 5 | PT-MAP PFR - w/o": [
+      4.615237427901628e-18,
+      "positive"
+     ],
+     "NTU-120 | level 0 | PT-MAP PFR - w/o": [
+      2.1663261973614612e-07,
+      "positive"
+     ],
+     "NTU-120 | level 1 | PT-MAP PFR - w/o": [
+      1.1920149650317738e-15,
+      "positive"
+     ],
+     "NTU-120 | level 2 | PT-MAP PFR - w/o": [
+      9.521447222263171e-20,
+      "positive"
+     ],
+     "NTU-120 | level 3 | PT-MAP PFR - w/o": [
+      4.133640418079721e-18,
+      "positive"
+     ],
+     "NTU-120 | level 4 | PT-MAP PFR - w/o": [
+      5.809091692075326e-19,
+      "positive"
+     ],
+     "NTU-120 | level 5 | PT-MAP PFR - w/o": [
+      3.2336270190231927e-20,
+      "positive"
+     ]
+    },
+    "counts": {
+     "positive": 12,
+     "n.s.": 0,
+     "negative": 0
+    }
+   }
+  }
+ ]
+}

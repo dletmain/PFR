@@ -1,0 +1,5815 @@
+{
+ "block": "table13",
+ "manuscript": "Table XIII and Section IV-C",
+ "description": "Table XIII. (a) Accuracy of each competitor of Table V under its published preprocessing and hyperparameters. (b) PFR minus each competitor given the best of three inputs (r, w, rw: the inputs of the note of Table XIII; BPA also over its two configurations, six combinations), one Holm family of 32; the accuracy of every candidate input is listed as well (ids starting with (b) candidates: every input and configuration that was run, including, for MAP with EPNet and ReRep on input w, the competitor output with and without a ReLU, variant output=relu), so that the choice of the best candidate can be checked; the competitor side of each comparison is the candidate with the highest mean accuracy.",
+ "quantities": [
+  {
+   "id": "(a) NTU-120 | PT-MAP | EPNet",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 82.92142756383127,
+    "ci95": [
+     82.15260325179868,
+     83.69025187586386
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-120 | MAP | EPNet",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 82.34178833403865,
+    "ci95": [
+     81.58374998424574,
+     83.09982668383157
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | PT-MAP | EPNet",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 91.99082960119428,
+    "ci95": [
+     90.79724459566162,
+     93.18441460672693
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | MAP | EPNet",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.0923970995948,
+    "ci95": [
+     90.9571061930984,
+     93.22768800609121
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | PT-MAP | EPNet",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.007948262243286,
+    "ci95": [
+     28.434885665710997,
+     29.581010858775574
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | MAP | EPNet",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.044727488151654,
+    "ci95": [
+     28.45666318918801,
+     29.6327917871153
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | PT-MAP | EPNet",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.34765007898894,
+    "ci95": [
+     32.73164067961765,
+     33.963659478360235
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | MAP | EPNet",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.4063981042654,
+    "ci95": [
+     32.77620723266187,
+     34.03658897586893
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) NTU-120 | MAP | EASE",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EASE",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 80.39793165467626,
+    "ci95": [
+     79.57881974642824,
+     81.21704356292427
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | MAP | EASE",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EASE",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 91.88766261462999,
+    "ci95": [
+     90.75671862248342,
+     93.01860660677656
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | MAP | EASE",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EASE",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.495951816745656,
+    "ci95": [
+     28.899824459752274,
+     30.092079173739037
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | MAP | EASE",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EASE",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.96252962085308,
+    "ci95": [
+     33.330282369590606,
+     34.59477687211556
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) NTU-120 | PT-MAP | ReRep",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "tau=100",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 86.5516998166173,
+    "ci95": [
+     85.79868474949603,
+     87.30471488373857
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-120 | MAP | ReRep",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "tau=100",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 85.99449851883199,
+    "ci95": [
+     85.2779247304112,
+     86.71107230725278
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | PT-MAP | ReRep",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "tau=0.3",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.47076491078411,
+    "ci95": [
+     91.44959355712993,
+     93.4919362644383
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | MAP | ReRep",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "tau=0.3",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.54993957489158,
+    "ci95": [
+     91.55290799450648,
+     93.54697115527668
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | PT-MAP | ReRep",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "ReRep",
+     "variant": "tau=30",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.110633886255922,
+    "ci95": [
+     28.4951510434608,
+     29.726116729051043
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | MAP | ReRep",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "ReRep",
+     "variant": "tau=30",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.162470379146914,
+    "ci95": [
+     28.561804265808615,
+     29.763136492485213
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | PT-MAP | ReRep",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "ReRep",
+     "variant": "tau=30",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.61621248025276,
+    "ci95": [
+     32.98422816293101,
+     34.248196797574515
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | MAP | ReRep",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "ReRep",
+     "variant": "tau=30",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 34.20270537124803,
+    "ci95": [
+     33.56166075894754,
+     34.84374998354852
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) NTU-120 | MAP | noHub",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "noHub",
+     "variant": "T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 87.48902348709268,
+    "ci95": [
+     86.76101984867579,
+     88.21702712550957
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | MAP | noHub",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "noHub",
+     "variant": "T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 95.17532167484181,
+    "ci95": [
+     94.31079219645855,
+     96.03985115322507
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | MAP | noHub",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "noHub",
+     "variant": "T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.297985781990523,
+    "ci95": [
+     28.658512561306672,
+     29.937459002674373
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | MAP | noHub",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "noHub",
+     "variant": "T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.96796011058452,
+    "ci95": [
+     33.33554851610307,
+     34.600371705065974
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) NTU-120 | PT-MAP | BPA",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 84.1500916913528,
+    "ci95": [
+     83.39746770085694,
+     84.90271568184866
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-120 | MAP | BPA",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 84.02331076315419,
+    "ci95": [
+     83.26992003778452,
+     84.77670148852386
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | PT-MAP | BPA",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.83580365394182,
+    "ci95": [
+     91.81082050770799,
+     93.86078680017566
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | MAP | BPA",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.79048482263451,
+    "ci95": [
+     91.79540571532364,
+     93.78556392994538
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | PT-MAP | BPA",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.840294233807267,
+    "ci95": [
+     29.25000614392504,
+     30.430582323689492
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | MAP | BPA",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 31.695300157977886,
+    "ci95": [
+     31.163232583546442,
+     32.22736773240933
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | PT-MAP | BPA",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.39479660347551,
+    "ci95": [
+     32.80234199027572,
+     33.987251216675304
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | MAP | BPA",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 36.155460110584514,
+    "ci95": [
+     35.57916808239711,
+     36.73175213877192
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) NTU-120 | PT-MAP | PFR - EPNet, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 5.10828102224103,
+    "ci95": [
+     4.523008978037892,
+     5.693553066444168
+    ],
+    "p": 3.0861139235794688e-34,
+    "wins": 118,
+    "losses": 2,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | EPNet | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=rw",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 74.49089258005361,
+    "ci95": [
+     73.78440591037065,
+     75.19737924973657
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | EPNet | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 73.17137466497391,
+    "ci95": [
+     72.49337159537657,
+     73.84937773457125
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | EPNet | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 82.92142756383127,
+    "ci95": [
+     82.15260325179868,
+     83.69025187586386
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-120 | MAP | PFR - EPNet, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 5.201588729016787,
+    "ci95": [
+     4.5686901351791045,
+     5.834487322854469
+    ],
+    "p": 4.7926585958893806e-32,
+    "wins": 117,
+    "losses": 3,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | EPNet | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=rw",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 73.55793306531245,
+    "ci95": [
+     72.84859119700373,
+     74.26727493362118
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | EPNet | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 74.50120785724361,
+    "ci95": [
+     73.81057606221484,
+     75.19183965227239
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | EPNet | input w | input=w;output=relu",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=w;output=relu",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 74.72545493017351,
+    "ci95": [
+     74.03448807081625,
+     75.41642178953077
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | EPNet | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 82.34178833403865,
+    "ci95": [
+     81.58374998424574,
+     83.09982668383157
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-60 | PT-MAP | PFR - EPNet, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 3.4193798725148676,
+    "ci95": [
+     2.702209416394662,
+     4.1365503286350735
+    ],
+    "p": 3.952446039160221e-16,
+    "wins": 119,
+    "losses": 1,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | EPNet | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=rw",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.5491398308097,
+    "ci95": [
+     91.56473289905905,
+     93.53354676256033
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | EPNet | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.5789969432004,
+    "ci95": [
+     91.68353281661658,
+     93.47446106978421
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | EPNet | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 91.99082960119428,
+    "ci95": [
+     90.79724459566162,
+     93.18441460672693
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-60 | MAP | PFR - EPNet, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 2.5292647093670766,
+    "ci95": [
+     1.846747523902427,
+     3.2117818948317263
+    ],
+    "p": 2.907725699091393e-11,
+    "wins": 118,
+    "losses": 2,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | EPNet | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=rw",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 91.46468685576171,
+    "ci95": [
+     90.3661217161986,
+     92.56325199532482
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | EPNet | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.97504798464492,
+    "ci95": [
+     92.17552629983565,
+     93.77456966945418
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | EPNet | input w | input=w;output=relu",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "input=w;output=relu",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.20249520153551,
+    "ci95": [
+     91.3052585317018,
+     93.09973187136923
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | EPNet | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.0923970995948,
+    "ci95": [
+     90.9571061930984,
+     93.22768800609121
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) PKU s.-t. | PT-MAP | PFR - EPNet, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.303893496577146,
+    "ci95": [
+     0.9462690069811392,
+     1.6615179861731528
+    ],
+    "p": 8.646089391297375e-12,
+    "wins": 160,
+    "losses": 80,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | EPNet | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EPNet",
+     "variant": "input=rw",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 32.28203988941548,
+    "ci95": [
+     31.71306159317194,
+     32.85101818565902
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | EPNet | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 32.407187993680886,
+    "ci95": [
+     31.804287638273557,
+     33.010088349088214
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | EPNet | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.007948262243286,
+    "ci95": [
+     28.434885665710997,
+     29.581010858775574
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU s.-t. | MAP | PFR - EPNet, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.819181147972617,
+    "ci95": [
+     0.4068477909299123,
+     1.2315145050153218
+    ],
+    "p": 0.00011857825570099163,
+    "wins": 148,
+    "losses": 92,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | EPNet | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EPNet",
+     "variant": "input=rw",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 30.88270142180095,
+    "ci95": [
+     30.322960318052353,
+     31.442442525549545
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | EPNet | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 32.45235979462875,
+    "ci95": [
+     31.862065067786673,
+     33.04265452147082
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | EPNet | input w | input=w;output=relu",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EPNet",
+     "variant": "input=w;output=relu",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 31.42797195892575,
+    "ci95": [
+     30.87020693104978,
+     31.98573698680172
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | EPNet | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.044727488151654,
+    "ci95": [
+     28.45666318918801,
+     29.6327917871153
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU off. | PT-MAP | PFR - EPNet, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.3646985255397581,
+    "ci95": [
+     1.0234009584453472,
+     1.705996092634169
+    ],
+    "p": 1.1762711523169932e-13,
+    "wins": 165,
+    "losses": 74,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | EPNet | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EPNet",
+     "variant": "input=rw",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 37.14948657187993,
+    "ci95": [
+     36.603615832263316,
+     37.69535731149655
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | EPNet | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 37.306230252764614,
+    "ci95": [
+     36.7544921517858,
+     37.85796835374343
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | EPNet | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.34765007898894,
+    "ci95": [
+     32.73164067961765,
+     33.963659478360235
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU off. | MAP | PFR - EPNet, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.0267739599789363,
+    "ci95": [
+     0.6238629800813867,
+     1.429684939876486
+    ],
+    "p": 1.0092977405749483e-06,
+    "wins": 154,
+    "losses": 86,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | EPNet | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EPNet",
+     "variant": "input=rw",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 36.39563586097946,
+    "ci95": [
+     35.84026814851502,
+     36.9510035734439
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | EPNet | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EPNet",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 37.5051836492891,
+    "ci95": [
+     36.90131772650894,
+     38.10904957206926
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | EPNet | input w | input=w;output=relu",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EPNet",
+     "variant": "input=w;output=relu",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 36.919924960505526,
+    "ci95": [
+     36.369862121116036,
+     37.469987799895016
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | EPNet | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EPNet",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.4063981042654,
+    "ci95": [
+     32.77620723266187,
+     34.03658897586893
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) NTU-120 | MAP | PFR - EASE, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EASE",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 7.145445408379178,
+    "ci95": [
+     6.414464125256111,
+     7.876426691502245
+    ],
+    "p": 1.441683709209667e-38,
+    "wins": 118,
+    "losses": 2,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | EASE | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EASE",
+     "variant": "input=rw",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 78.23621984765128,
+    "ci95": [
+     77.33695503405956,
+     79.13548466124301
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | EASE | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EASE",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 80.35226230780083,
+    "ci95": [
+     79.52294158245653,
+     81.18158303314513
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | EASE | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EASE",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 80.39793165467626,
+    "ci95": [
+     79.57881974642824,
+     81.21704356292427
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-60 | MAP | PFR - EASE, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EASE",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.6033387834411506,
+    "ci95": [
+     0.8353845422223958,
+     2.3712930246599053
+    ],
+    "p": 6.666705141048485e-05,
+    "wins": 116,
+    "losses": 4,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | EASE | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EASE",
+     "variant": "input=rw",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 93.00774863154902,
+    "ci95": [
+     92.21023409094148,
+     93.80526317215656
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | EASE | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EASE",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 93.90097391057084,
+    "ci95": [
+     93.16015696433676,
+     94.64179085680492
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | EASE | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "EASE",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 91.88766261462999,
+    "ci95": [
+     90.75671862248342,
+     93.01860660677656
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) PKU s.-t. | MAP | PFR - EASE, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EASE",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.2077080042127435,
+    "ci95": [
+     0.7746296964333708,
+     1.6407863119921162
+    ],
+    "p": 1.0067768823505755e-07,
+    "wins": 155,
+    "losses": 84,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | EASE | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EASE",
+     "variant": "input=rw",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 30.754838072669827,
+    "ci95": [
+     30.165612217014626,
+     31.344063928325028
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | EASE | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EASE",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 32.06383293838862,
+    "ci95": [
+     31.434195061086093,
+     32.69347081569115
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | EASE | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "EASE",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.495951816745656,
+    "ci95": [
+     28.899824459752274,
+     30.092079173739037
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU off. | MAP | PFR - EASE, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EASE",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.8406562664560295,
+    "ci95": [
+     0.43891447486163393,
+     1.242398058050425
+    ],
+    "p": 5.179663272859576e-05,
+    "wins": 146,
+    "losses": 93,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | EASE | input rw | input=rw",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EASE",
+     "variant": "input=rw",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 37.09641587677725,
+    "ci95": [
+     36.48298810139599,
+     37.70984365215851
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | EASE | input w | input=w",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EASE",
+     "variant": "input=w",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 37.691301342812004,
+    "ci95": [
+     37.04048094641553,
+     38.34212173920848
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | EASE | published configuration (input r) | -",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "EASE",
+     "variant": "",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.96252962085308,
+    "ci95": [
+     33.330282369590606,
+     34.59477687211556
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) NTU-120 | PT-MAP | PFR - ReRep, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "tau=100",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.4780087694550241,
+    "ci95": [
+     0.8656083589070521,
+     2.0904091800029962
+    ],
+    "p": 5.083572975126345e-06,
+    "wins": 86,
+    "losses": 34,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | ReRep | input rw | input=rw;tau=30",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=rw;tau=30",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 85.32250670052194,
+    "ci95": [
+     84.61108754187565,
+     86.03392585916824
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | ReRep | input w | input=w;tau=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=w;tau=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 83.37701897305685,
+    "ci95": [
+     82.68959226935551,
+     84.06444567675818
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | ReRep | published configuration (input r) | tau=100",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "tau=100",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 86.5516998166173,
+    "ci95": [
+     85.79868474949603,
+     87.30471488373857
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-120 | MAP | PFR - ReRep, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "tau=100",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.548878544223444,
+    "ci95": [
+     0.9382270735431529,
+     2.1595300149037353
+    ],
+    "p": 1.8135696236568454e-06,
+    "wins": 95,
+    "losses": 25,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | ReRep | input rw | input=rw;tau=30",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=rw;tau=30",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 83.42612674566229,
+    "ci95": [
+     82.71098344974753,
+     84.14127004157704
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | ReRep | input w | input=w;output=relu;tau=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=w;output=relu;tau=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 83.14787875581888,
+    "ci95": [
+     82.45363858658044,
+     83.84211892505732
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | ReRep | input w | input=w;tau=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=w;tau=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 83.9317957398787,
+    "ci95": [
+     83.24174332757819,
+     84.6218481521792
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | ReRep | published configuration (input r) | tau=100",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "tau=100",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 85.99449851883199,
+    "ci95": [
+     85.2779247304112,
+     86.71107230725278
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-60 | PT-MAP | PFR - ReRep, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=w;tau=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.9899350726286096,
+    "ci95": [
+     0.4513376446639281,
+     1.528532500593291
+    ],
+    "p": 0.00040555975242625677,
+    "wins": 116,
+    "losses": 4,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | ReRep | input rw | input=rw;tau=30",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=rw;tau=30",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 94.60439326082323,
+    "ci95": [
+     93.66175133174077,
+     95.54703518990569
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | ReRep | input w | input=w;tau=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=w;tau=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 95.00844174308668,
+    "ci95": [
+     94.24886754147718,
+     95.76801594469617
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | ReRep | published configuration (input r) | tau=0.3",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "tau=0.3",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.47076491078411,
+    "ci95": [
+     91.44959355712993,
+     93.4919362644383
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-60 | MAP | PFR - ReRep, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=w;tau=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.5454550840027487,
+    "ci95": [
+     -0.04920420575707085,
+     1.140114373762568
+    ],
+    "p": 0.07184786359152948,
+    "wins": 116,
+    "losses": 4,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | ReRep | input rw | input=rw;tau=30",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=rw;tau=30",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 94.29444799886257,
+    "ci95": [
+     93.44606030149716,
+     95.14283569622798
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | ReRep | input w | input=w;output=relu;tau=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=w;output=relu;tau=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 94.52726238714719,
+    "ci95": [
+     93.74521797432753,
+     95.30930679996685
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | ReRep | input w | input=w;tau=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "input=w;tau=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 94.95885761000926,
+    "ci95": [
+     94.19706929545063,
+     95.72064592456789
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | ReRep | published configuration (input r) | tau=0.3",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "ReRep",
+     "variant": "tau=0.3",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.54993957489158,
+    "ci95": [
+     91.55290799450648,
+     93.54697115527668
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) PKU s.-t. | PT-MAP | PFR - ReRep, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "ReRep",
+     "variant": "input=rw;tau=1",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 2.108099657714587,
+    "ci95": [
+     1.7377198756732966,
+     2.4784794397558776
+    ],
+    "p": 1.0116615409812021e-23,
+    "wins": 185,
+    "losses": 55,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | ReRep | input rw | input=rw;tau=1",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "ReRep",
+     "variant": "input=rw;tau=1",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 31.602981832543446,
+    "ci95": [
+     31.058028078524,
+     32.14793558656289
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | ReRep | input w | input=w;tau=1",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "ReRep",
+     "variant": "input=w;tau=1",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 30.884429304897317,
+    "ci95": [
+     30.325294576429553,
+     31.44356403336508
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | ReRep | published configuration (input r) | tau=30",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "ReRep",
+     "variant": "tau=30",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.110633886255922,
+    "ci95": [
+     28.4951510434608,
+     29.726116729051043
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU s.-t. | MAP | PFR - ReRep, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "ReRep",
+     "variant": "input=w;tau=1",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 2.415004607688257,
+    "ci95": [
+     2.0041861281751587,
+     2.8258230872013557
+    ],
+    "p": 6.549408247533848e-25,
+    "wins": 179,
+    "losses": 61,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | ReRep | input rw | input=rw;tau=1",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "ReRep",
+     "variant": "input=rw;tau=1",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 30.379887440758292,
+    "ci95": [
+     29.84574421758166,
+     30.914030663934923
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | ReRep | input w | input=w;output=relu;tau=1",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "ReRep",
+     "variant": "input=w;output=relu;tau=1",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 30.713615718799367,
+    "ci95": [
+     30.171586480696117,
+     31.255644956902618
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | ReRep | input w | input=w;tau=1",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "ReRep",
+     "variant": "input=w;tau=1",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 30.856536334913116,
+    "ci95": [
+     30.2988340609424,
+     31.41423860888383
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | ReRep | published configuration (input r) | tau=30",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "ReRep",
+     "variant": "tau=30",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.162470379146914,
+    "ci95": [
+     28.561804265808615,
+     29.763136492485213
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU off. | PT-MAP | PFR - ReRep, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "ReRep",
+     "variant": "input=rw;tau=30",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": -0.057842943654554606,
+    "ci95": [
+     -0.41863764291297906,
+     0.30295175560386983
+    ],
+    "p": 0.7524128378799022,
+    "wins": 118,
+    "losses": 121,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | ReRep | input rw | input=rw;tau=30",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "ReRep",
+     "variant": "input=rw;tau=30",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 38.72877172195892,
+    "ci95": [
+     38.11959214125414,
+     39.337951302663704
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | ReRep | input w | input=w;tau=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "ReRep",
+     "variant": "input=w;tau=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 38.57844589257503,
+    "ci95": [
+     37.98157262135359,
+     39.17531916379647
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | ReRep | published configuration (input r) | tau=30",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "ReRep",
+     "variant": "tau=30",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.61621248025276,
+    "ci95": [
+     32.98422816293101,
+     34.248196797574515
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU off. | MAP | PFR - ReRep, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "ReRep",
+     "variant": "input=w;tau=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": -0.5604100842548709,
+    "ci95": [
+     -0.9882340062850121,
+     -0.1325861622247298
+    ],
+    "p": 0.010465412780167415,
+    "wins": 94,
+    "losses": 146,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | ReRep | input rw | input=rw;tau=30",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "ReRep",
+     "variant": "input=rw;tau=30",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 37.988990916271725,
+    "ci95": [
+     37.35416584260576,
+     38.62381598993769
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | ReRep | input w | input=w;output=relu;tau=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "ReRep",
+     "variant": "input=w;output=relu;tau=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 38.27384478672986,
+    "ci95": [
+     37.66990634295236,
+     38.87778323050736
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | ReRep | input w | input=w;tau=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "ReRep",
+     "variant": "input=w;tau=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 39.0923676935229,
+    "ci95": [
+     38.4285960746436,
+     39.756139312402205
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | ReRep | published configuration (input r) | tau=30",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "ReRep",
+     "variant": "tau=30",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 34.20270537124803,
+    "ci95": [
+     33.56166075894754,
+     34.84374998354852
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) NTU-120 | MAP | PFR - noHub, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "noHub",
+     "variant": "input=w;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": -0.18276555226407204,
+    "ci95": [
+     -0.8647103311856879,
+     0.49917922665754383
+    ],
+    "p": 0.5966299400676679,
+    "wins": 42,
+    "losses": 78,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | noHub | input rw | input=rw;T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "noHub",
+     "variant": "input=rw;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 87.20372231626465,
+    "ci95": [
+     86.42947129008927,
+     87.97797334244002
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | noHub | input w | input=w;T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "noHub",
+     "variant": "input=w;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 87.7261426153195,
+    "ci95": [
+     86.91075194745324,
+     88.54153328318577
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | noHub | published configuration (input r) | T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "noHub",
+     "variant": "T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 87.48902348709268,
+    "ci95": [
+     86.76101984867579,
+     88.21702712550957
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-60 | MAP | PFR - noHub, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "noHub",
+     "variant": "input=w;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": -0.6480296675434226,
+    "ci95": [
+     -1.3810517182188873,
+     0.08499238313204194
+    ],
+    "p": 0.0826072882838915,
+    "wins": 2,
+    "losses": 118,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | noHub | input rw | input=rw;T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "noHub",
+     "variant": "input=rw;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 94.02742233596358,
+    "ci95": [
+     92.72983517064002,
+     95.32500950128714
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | noHub | input w | input=w;T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "noHub",
+     "variant": "input=w;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 96.15234236155541,
+    "ci95": [
+     95.53199557964496,
+     96.77268914346587
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | noHub | published configuration (input r) | T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "noHub",
+     "variant": "T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 95.17532167484181,
+    "ci95": [
+     94.31079219645855,
+     96.03985115322507
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) PKU s.-t. | MAP | PFR - noHub, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "noHub",
+     "variant": "input=w;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.8771392838335965,
+    "ci95": [
+     1.3912542358334545,
+     2.3630243318337385
+    ],
+    "p": 6.28216047539357e-13,
+    "wins": 160,
+    "losses": 80,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | noHub | input rw | input=rw;T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "noHub",
+     "variant": "input=rw;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 30.98365916271722,
+    "ci95": [
+     30.3096780067652,
+     31.65764031866924
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | noHub | input w | input=w;T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "noHub",
+     "variant": "input=w;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 31.394401658767773,
+    "ci95": [
+     30.71045609082239,
+     32.078347226713156
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | noHub | published configuration (input r) | T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "noHub",
+     "variant": "T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.297985781990523,
+    "ci95": [
+     28.658512561306672,
+     29.937459002674373
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU off. | MAP | PFR - noHub, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "noHub",
+     "variant": "input=rw;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.690774749868352,
+    "ci95": [
+     1.2837096244900488,
+     2.0978398752466556
+    ],
+    "p": 1.657195564913073e-14,
+    "wins": 173,
+    "losses": 66,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | noHub | input rw | input=rw;T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "noHub",
+     "variant": "input=rw;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 36.84118285939969,
+    "ci95": [
+     36.21187163239944,
+     37.47049408639993
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | noHub | input w | input=w;T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "noHub",
+     "variant": "input=w;T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 36.774782780410746,
+    "ci95": [
+     36.03136584140531,
+     37.51819971941618
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | noHub | published configuration (input r) | T=50",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "noHub",
+     "variant": "T=50",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.96796011058452,
+    "ci95": [
+     33.33554851610307,
+     34.600371705065974
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) NTU-120 | PT-MAP | PFR - BPA, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 3.879616894719519,
+    "ci95": [
+     3.302401724416534,
+     4.456832065022503
+    ],
+    "p": 2.599402455531341e-25,
+    "wins": 113,
+    "losses": 7,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | BPA | input rw | input=rw;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 77.20173860911271,
+    "ci95": [
+     76.52684952857503,
+     77.87662768965039
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | BPA | input rw | input=rw;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 82.89475772323318,
+    "ci95": [
+     82.10700101771167,
+     83.6825144287547
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | BPA | input w | input=w;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 75.5480321625053,
+    "ci95": [
+     74.8936780520406,
+     76.20238627296999
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | BPA | input w | input=w;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 82.2384592326139,
+    "ci95": [
+     81.451403789574,
+     83.02551467565381
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | BPA | published configuration (input r) | ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 84.1500916913528,
+    "ci95": [
+     83.39746770085694,
+     84.90271568184866
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | PT-MAP | BPA | published configuration (input r) | ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 82.15770031033996,
+    "ci95": [
+     81.29418089566315,
+     83.02121972501678
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-120 | MAP | PFR - BPA, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 3.5200662999012553,
+    "ci95": [
+     2.8945058531472236,
+     4.145626746655287
+    ],
+    "p": 3.480606765773842e-20,
+    "wins": 112,
+    "losses": 8,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | BPA | input rw | input=rw;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 66.50365002115954,
+    "ci95": [
+     65.82666373435008,
+     67.18063630796901
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | BPA | input rw | input=rw;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 74.2286905769502,
+    "ci95": [
+     73.54193474676157,
+     74.91544640713883
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | BPA | input w | input=w;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 66.09884151502327,
+    "ci95": [
+     65.43420026254307,
+     66.76348276750346
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | BPA | input w | input=w;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 72.20028389053462,
+    "ci95": [
+     71.52841233423885,
+     72.87215544683039
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | BPA | published configuration (input r) | ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 75.65651890252505,
+    "ci95": [
+     75.0417942355918,
+     76.2712435694583
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-120 | MAP | BPA | published configuration (input r) | ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 84.02331076315419,
+    "ci95": [
+     83.26992003778452,
+     84.77670148852386
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-60 | PT-MAP | PFR - BPA, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.837130636714769,
+    "ci95": [
+     1.3069378093999227,
+     2.3673234640296155
+    ],
+    "p": 3.2761766869083765e-10,
+    "wins": 116,
+    "losses": 4,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | BPA | input rw | input=rw;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 93.86542972915335,
+    "ci95": [
+     93.1405574864878,
+     94.5903019718189
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | BPA | input rw | input=rw;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 94.16124617900051,
+    "ci95": [
+     93.49411804512671,
+     94.82837431287432
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | BPA | input w | input=w;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 93.3918035117651,
+    "ci95": [
+     92.57825486735122,
+     94.20535215617899
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | BPA | input w | input=w;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 93.75693111537642,
+    "ci95": [
+     92.90710341492604,
+     94.6067588158268
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | BPA | published configuration (input r) | ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.83580365394182,
+    "ci95": [
+     91.81082050770799,
+     93.86078680017566
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | PT-MAP | BPA | published configuration (input r) | ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 91.84625364327859,
+    "ci95": [
+     90.67117705828744,
+     93.02133022826973
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) NTU-60 | MAP | PFR - BPA, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 2.7138278713774553,
+    "ci95": [
+     1.8699094022018123,
+     3.5577463405530985
+    ],
+    "p": 3.751827539221278e-09,
+    "wins": 119,
+    "losses": 1,
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | BPA | input rw | input=rw;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 79.5731143811758,
+    "ci95": [
+     78.5500699367816,
+     80.59615882557
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | BPA | input rw | input=rw;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.27376128527762,
+    "ci95": [
+     91.30620544029762,
+     93.24131713025761
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | BPA | input w | input=w;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 79.28182981445937,
+    "ci95": [
+     78.24084214028795,
+     80.32281748863079
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | BPA | input w | input=w;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 91.9672815810052,
+    "ci95": [
+     91.0751573622263,
+     92.85940579978408
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | BPA | published configuration (input r) | ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 86.74193147081822,
+    "ci95": [
+     85.75478275045764,
+     87.7290801911788
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) candidates | NTU-60 | MAP | BPA | published configuration (input r) | ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.79048482263451,
+    "ci95": [
+     91.79540571532364,
+     93.78556392994538
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(b) PKU s.-t. | PT-MAP | PFR - BPA, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.345362690889942,
+    "ci95": [
+     0.9853081182460335,
+     1.7054172635338507
+    ],
+    "p": 2.931662332875343e-12,
+    "wins": 164,
+    "losses": 76,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | BPA | input rw | input=rw;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 32.28253357030016,
+    "ci95": [
+     31.697149920468366,
+     32.86791722013195
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | BPA | input rw | input=rw;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 31.681230252764614,
+    "ci95": [
+     31.072097969827414,
+     32.29036253570182
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | BPA | input w | input=w;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 32.36571879936809,
+    "ci95": [
+     31.80312654004698,
+     32.928311058689204
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | BPA | input w | input=w;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 31.841182859399684,
+    "ci95": [
+     31.23633145625068,
+     32.446034262548686
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | BPA | published configuration (input r) | ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.840294233807267,
+    "ci95": [
+     29.25000614392504,
+     30.430582323689492
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | PT-MAP | BPA | published configuration (input r) | ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 28.111176935229068,
+    "ci95": [
+     27.551801280781255,
+     28.67055258967688
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU s.-t. | MAP | PFR - BPA, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.576240784623486,
+    "ci95": [
+     1.1783927268294723,
+     1.9740888424174998
+    ],
+    "p": 1.8581386699371616e-13,
+    "wins": 165,
+    "losses": 75,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | BPA | input rw | input=rw;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 27.278830963665087,
+    "ci95": [
+     26.82208122470864,
+     27.735580702621533
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | BPA | input rw | input=rw;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 30.141933254344394,
+    "ci95": [
+     29.623094056061788,
+     30.660772452627
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | BPA | input w | input=w;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 26.9391785150079,
+    "ci95": [
+     26.48467608181046,
+     27.39368094820534
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | BPA | input w | input=w;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.70354462875197,
+    "ci95": [
+     29.186834505129404,
+     30.220254752374537
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | BPA | published configuration (input r) | ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 31.695300157977886,
+    "ci95": [
+     31.163232583546442,
+     32.22736773240933
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU s.-t. | MAP | BPA | published configuration (input r) | ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 30.434439178515007,
+    "ci95": [
+     29.85475430836997,
+     31.014124048660044
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU off. | PT-MAP | PFR - BPA, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 1.6451092680358086,
+    "ci95": [
+     1.2479845394086595,
+     2.042233996662958
+    ],
+    "p": 1.907542551025958e-14,
+    "wins": 173,
+    "losses": 67,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | BPA | input rw | input=rw;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 36.652596761453395,
+    "ci95": [
+     36.096860719298434,
+     37.20833280360836
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | BPA | input rw | input=rw;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 36.83402448657187,
+    "ci95": [
+     36.2762394539637,
+     37.39180951918004
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | BPA | input w | input=w;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 36.84167654028436,
+    "ci95": [
+     36.24021769682155,
+     37.44313538374717
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | BPA | input w | input=w;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 37.02581951026856,
+    "ci95": [
+     36.413212398965015,
+     37.63842662157211
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | BPA | published configuration (input r) | ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.39479660347551,
+    "ci95": [
+     32.80234199027572,
+     33.987251216675304
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | PT-MAP | BPA | published configuration (input r) | ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 32.066795023696685,
+    "ci95": [
+     31.481607445888205,
+     32.65198260150517
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU off. | MAP | PFR - BPA, best input",
+   "kind": "paired",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 2.3764974986835172,
+    "ci95": [
+     1.9357670630666486,
+     2.817227934300386
+    ],
+    "p": 7.707201004929503e-22,
+    "wins": 193,
+    "losses": 47,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | BPA | input rw | input=rw;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 31.0801737756714,
+    "ci95": [
+     30.595094119379155,
+     31.565253431963647
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | BPA | input rw | input=rw;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "input=rw;ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 34.32760663507109,
+    "ci95": [
+     33.82685486301876,
+     34.828358407123424
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | BPA | input w | input=w;ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 30.393463665086884,
+    "ci95": [
+     29.91066403684937,
+     30.8762632933244
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | BPA | input w | input=w;ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "best_input",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "input=w;ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.74580371248025,
+    "ci95": [
+     33.218486312380804,
+     34.2731211125797
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | BPA | published configuration (input r) | ot_reg=0.1;iters=5",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "ot_reg=0.1;iters=5",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 36.155460110584514,
+    "ci95": [
+     35.57916808239711,
+     36.73175213877192
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) candidates | PKU off. | MAP | BPA | published configuration (input r) | ot_reg=0.2;iters=10",
+   "kind": "mean",
+   "csv": "per_draw/transforms.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "same_slot",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "BPA",
+     "variant": "ot_reg=0.2;iters=10",
+     "readout": "MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.90748420221169,
+    "ci95": [
+     33.32827420154561,
+     34.48669420287777
+    ],
+    "K": 240
+   }
+  }
+ ],
+ "families": [
+  {
+   "name": "(b) best input, 32 comparisons",
+   "members": [
+    "(b) NTU-120 | PT-MAP | PFR - EPNet, best input",
+    "(b) NTU-120 | MAP | PFR - EPNet, best input",
+    "(b) NTU-60 | PT-MAP | PFR - EPNet, best input",
+    "(b) NTU-60 | MAP | PFR - EPNet, best input",
+    "(b) PKU s.-t. | PT-MAP | PFR - EPNet, best input",
+    "(b) PKU s.-t. | MAP | PFR - EPNet, best input",
+    "(b) PKU off. | PT-MAP | PFR - EPNet, best input",
+    "(b) PKU off. | MAP | PFR - EPNet, best input",
+    "(b) NTU-120 | MAP | PFR - EASE, best input",
+    "(b) NTU-60 | MAP | PFR - EASE, best input",
+    "(b) PKU s.-t. | MAP | PFR - EASE, best input",
+    "(b) PKU off. | MAP | PFR - EASE, best input",
+    "(b) NTU-120 | PT-MAP | PFR - ReRep, best input",
+    "(b) NTU-120 | MAP | PFR - ReRep, best input",
+    "(b) NTU-60 | PT-MAP | PFR - ReRep, best input",
+    "(b) NTU-60 | MAP | PFR - ReRep, best input",
+    "(b) PKU s.-t. | PT-MAP | PFR - ReRep, best input",
+    "(b) PKU s.-t. | MAP | PFR - ReRep, best input",
+    "(b) PKU off. | PT-MAP | PFR - ReRep, best input",
+    "(b) PKU off. | MAP | PFR - ReRep, best input",
+    "(b) NTU-120 | MAP | PFR - noHub, best input",
+    "(b) NTU-60 | MAP | PFR - noHub, best input",
+    "(b) PKU s.-t. | MAP | PFR - noHub, best input",
+    "(b) PKU off. | MAP | PFR - noHub, best input",
+    "(b) NTU-120 | PT-MAP | PFR - BPA, best input",
+    "(b) NTU-120 | MAP | PFR - BPA, best input",
+    "(b) NTU-60 | PT-MAP | PFR - BPA, best input",
+    "(b) NTU-60 | MAP | PFR - BPA, best input",
+    "(b) PKU s.-t. | PT-MAP | PFR - BPA, best input",
+    "(b) PKU s.-t. | MAP | PFR - BPA, best input",
+    "(b) PKU off. | PT-MAP | PFR - BPA, best input",
+    "(b) PKU off. | MAP | PFR - BPA, best input"
+   ],
+   "expected": {
+    "decisions": {
+     "(b) NTU-120 | PT-MAP | PFR - EPNet, best input": [
+      9.566953163096353e-33,
+      "positive"
+     ],
+     "(b) NTU-120 | MAP | PFR - EPNet, best input": [
+      1.4377975787668142e-30,
+      "positive"
+     ],
+     "(b) NTU-60 | PT-MAP | PFR - EPNet, best input": [
+      9.48587049398453e-15,
+      "positive"
+     ],
+     "(b) NTU-60 | MAP | PFR - EPNet, best input": [
+      4.6523611185462287e-10,
+      "positive"
+     ],
+     "(b) PKU s.-t. | PT-MAP | PFR - EPNet, best input": [
+      1.4698351965205538e-10,
+      "positive"
+     ],
+     "(b) PKU s.-t. | MAP | PFR - EPNet, best input": [
+      0.0008300477899069414,
+      "positive"
+     ],
+     "(b) PKU off. | PT-MAP | PFR - EPNet, best input": [
+      2.4701694198656857e-12,
+      "positive"
+     ],
+     "(b) PKU off. | MAP | PFR - EPNet, best input": [
+      1.2111572886899379e-05,
+      "positive"
+     ],
+     "(b) NTU-120 | MAP | PFR - EASE, best input": [
+      4.613387869470935e-37,
+      "positive"
+     ],
+     "(b) NTU-60 | MAP | PFR - EASE, best input": [
+      0.0005333364112838788,
+      "positive"
+     ],
+     "(b) PKU s.-t. | MAP | PFR - EASE, best input": [
+      1.3088099470557482e-06,
+      "positive"
+     ],
+     "(b) PKU off. | MAP | PFR - EASE, best input": [
+      0.0004661696945573618,
+      "positive"
+     ],
+     "(b) NTU-120 | PT-MAP | PFR - ReRep, best input": [
+      5.083572975126345e-05,
+      "positive"
+     ],
+     "(b) NTU-120 | MAP | PFR - ReRep, best input": [
+      1.99492658602253e-05,
+      "positive"
+     ],
+     "(b) NTU-60 | PT-MAP | PFR - ReRep, best input": [
+      0.0024333585145575407,
+      "positive"
+     ],
+     "(b) NTU-60 | MAP | PFR - ReRep, best input": [
+      0.2873914543661179,
+      "n.s."
+     ],
+     "(b) PKU s.-t. | PT-MAP | PFR - ReRep, best input": [
+      2.731486160649246e-22,
+      "positive"
+     ],
+     "(b) PKU s.-t. | MAP | PFR - ReRep, best input": [
+      1.8338343093094776e-23,
+      "positive"
+     ],
+     "(b) PKU off. | PT-MAP | PFR - ReRep, best input": [
+      1.0,
+      "n.s."
+     ],
+     "(b) PKU off. | MAP | PFR - ReRep, best input": [
+      0.05232706390083708,
+      "n.s."
+     ],
+     "(b) NTU-120 | MAP | PFR - noHub, best input": [
+      1.0,
+      "n.s."
+     ],
+     "(b) NTU-60 | MAP | PFR - noHub, best input": [
+      0.2873914543661179,
+      "n.s."
+     ],
+     "(b) PKU s.-t. | MAP | PFR - noHub, best input": [
+      1.1936104903247783e-11,
+      "positive"
+     ],
+     "(b) PKU off. | MAP | PFR - noHub, best input": [
+      3.811549799300068e-13,
+      "positive"
+     ],
+     "(b) NTU-120 | PT-MAP | PFR - BPA, best input": [
+      7.538267121040888e-24,
+      "positive"
+     ],
+     "(b) NTU-120 | MAP | PFR - BPA, best input": [
+      8.701516914434606e-19,
+      "positive"
+     ],
+     "(b) NTU-60 | PT-MAP | PFR - BPA, best input": [
+      4.914265030362565e-09,
+      "positive"
+     ],
+     "(b) NTU-60 | MAP | PFR - BPA, best input": [
+      5.2525585549097896e-08,
+      "positive"
+     ],
+     "(b) PKU s.-t. | PT-MAP | PFR - BPA, best input": [
+      5.276992199175617e-11,
+      "positive"
+     ],
+     "(b) PKU s.-t. | MAP | PFR - BPA, best input": [
+      3.716277339874323e-12,
+      "positive"
+     ],
+     "(b) PKU off. | PT-MAP | PFR - BPA, best input": [
+      4.196593612257108e-13,
+      "positive"
+     ],
+     "(b) PKU off. | MAP | PFR - BPA, best input": [
+      2.0038722612816707e-20,
+      "positive"
+     ]
+    },
+    "counts": {
+     "positive": 27,
+     "n.s.": 5,
+     "negative": 0
+    }
+   }
+  }
+ ]
+}

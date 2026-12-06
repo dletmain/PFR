@@ -1,0 +1,868 @@
+{
+ "block": "fig4",
+ "manuscript": "Fig. 4 and Section IV-D",
+ "description": "Fig. 4: per-class recall gain of PT-MAP from PFR on the PKU-MMD II pool with the self-trained (s.-t.) and the official (off.) checkpoint, from the per-class counts (recall = n_correct / n_query of the class in each draw; PFR averaged over seeds 0-2 first), with the paired 95% t-interval. Class k is the k-th evaluation class of the pool (protocol/splits/pkummd2.json); the class sizes of the bottom strip are the rows per class of the pool (protocol/sha256_manifest.json). Not tested.",
+ "quantities": [
+  {
+   "id": "PKU s.-t. | class 0 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "0"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "0"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 21.54727095516569,
+    "ci95": [
+     18.763910688731805,
+     24.330631221599575
+    ],
+    "p": 3.9252379901327325e-37,
+    "wins": 195,
+    "losses": 42,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU s.-t. | class 1 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "1"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "1"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 5.116833571769194,
+    "ci95": [
+     3.9171450008864745,
+     6.316522142651914
+    ],
+    "p": 3.945864340364785e-15,
+    "wins": 176,
+    "losses": 63,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU s.-t. | class 2 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "2"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "2"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": -5.299232158988258,
+    "ci95": [
+     -7.8372480587814,
+     -2.761216259195116
+    ],
+    "p": 5.3726438746115624e-05,
+    "wins": 53,
+    "losses": 187,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU s.-t. | class 3 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "3"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "3"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 0.9312865497076025,
+    "ci95": [
+     -0.029930953834951257,
+     1.8925040532501562
+    ],
+    "p": 0.05751192499161548,
+    "wins": 118,
+    "losses": 119,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU s.-t. | class 4 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "4"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "4"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 4.524154589371981,
+    "ci95": [
+     1.8658924077105108,
+     7.18241677103345
+    ],
+    "p": 0.0009303479558202899,
+    "wins": 125,
+    "losses": 106,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU s.-t. | class 5 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "5"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "5"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 0.867926476662536,
+    "ci95": [
+     0.07210284685832336,
+     1.6637501064667486
+    ],
+    "p": 0.0326858225116875,
+    "wins": 147,
+    "losses": 89,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU s.-t. | class 6 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "6"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "6"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 13.813813813813814,
+    "ci95": [
+     11.200274078517863,
+     16.427353549109764
+    ],
+    "p": 3.5397865255383945e-21,
+    "wins": 182,
+    "losses": 53,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU s.-t. | class 7 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "7"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "7"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 4.524970449172576,
+    "ci95": [
+     3.4354736935176877,
+     5.614467204827465
+    ],
+    "p": 1.663696338200704e-14,
+    "wins": 172,
+    "losses": 67,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU s.-t. | class 8 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "8"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "8"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": -0.08260233918128689,
+    "ci95": [
+     -0.9742856190332349,
+     0.809080940670661
+    ],
+    "p": 0.8553543746938737,
+    "wins": 126,
+    "losses": 111,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU s.-t. | class 9 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "9"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "9"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 5.911458333333333,
+    "ci95": [
+     4.809742834057425,
+     7.013173832609241
+    ],
+    "p": 1.1264901525548655e-21,
+    "wins": 182,
+    "losses": 57,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU off. | class 0 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "0"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "0"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 16.90911306042885,
+    "ci95": [
+     14.198649698329152,
+     19.61957642252855
+    ],
+    "p": 3.1475292082031125e-27,
+    "wins": 210,
+    "losses": 30,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU off. | class 1 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "1"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "1"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 6.198736289938006,
+    "ci95": [
+     4.959594418922352,
+     7.437878160953661
+    ],
+    "p": 1.9115015682033968e-19,
+    "wins": 185,
+    "losses": 54,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU off. | class 2 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "2"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "2"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": -2.9607046070460656,
+    "ci95": [
+     -4.301878229068149,
+     -1.6195309850239827
+    ],
+    "p": 2.0280632675343795e-05,
+    "wins": 10,
+    "losses": 193,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU off. | class 3 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "3"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "3"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 2.156432748538011,
+    "ci95": [
+     0.7479606849818319,
+     3.5649048120941895
+    ],
+    "p": 0.0028373779967528017,
+    "wins": 135,
+    "losses": 104,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU off. | class 4 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "4"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "4"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 3.341787439613526,
+    "ci95": [
+     0.5492096789863452,
+     6.1343652002407065
+    ],
+    "p": 0.019212406615337994,
+    "wins": 98,
+    "losses": 133,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU off. | class 5 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "5"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "5"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 0.9959727385377943,
+    "ci95": [
+     0.14582317972628844,
+     1.8461222973493001
+    ],
+    "p": 0.02186317811068432,
+    "wins": 132,
+    "losses": 106,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU off. | class 6 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "6"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "6"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 26.26126126126126,
+    "ci95": [
+     22.752382205012047,
+     29.770140317510474
+    ],
+    "p": 2.0022353236152995e-35,
+    "wins": 219,
+    "losses": 20,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU off. | class 7 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "7"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "7"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 2.835401891252955,
+    "ci95": [
+     1.1719873493365096,
+     4.4988164331694005
+    ],
+    "p": 0.000913766508914526,
+    "wins": 145,
+    "losses": 93,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU off. | class 8 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "8"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "8"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 4.1308479532163735,
+    "ci95": [
+     3.04190758535211,
+     5.219788321080637
+    ],
+    "p": 1.4739343930391417e-12,
+    "wins": 170,
+    "losses": 69,
+    "K": 240
+   }
+  },
+  {
+   "id": "PKU off. | class 9 | PT-MAP recall PFR - w/o",
+   "kind": "paired",
+   "csv": "per_draw/by_class/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "9"
+    }
+   },
+   "b": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP",
+     "class": "9"
+    }
+   },
+   "column": "recall",
+   "expected": {
+    "mean": 6.663049768518518,
+    "ci95": [
+     5.462181832784428,
+     7.863917704252608
+    ],
+    "p": 8.1037831394505e-23,
+    "wins": 188,
+    "losses": 50,
+    "K": 240
+   }
+  }
+ ],
+ "families": []
+}

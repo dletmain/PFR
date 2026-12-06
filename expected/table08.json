@@ -1,0 +1,1179 @@
+{
+ "block": "table08",
+ "manuscript": "Table VIII",
+ "description": "Table VIII, PT-MAP. (a) Accuracy of NN and PT-MAP without PFR (w/o), of PT-MAP with PFR_v7 (third row) and with PFR. (b) PFR minus PFR_v1 to PFR_v4 (the rows of Table IX(a) in order; Table VIII(b) shows the first three) on the PKU-MMD II average (per-draw mean of the two PKU-MMD II settings); one Holm family of 4. (c) PFR minus PFR_v5 and PFR_v6 (first and second rows): each row forms one Holm family over the four settings, and the PKU-MMD II averages are tested singly. The third row of (c) is not part of this release.",
+ "quantities": [
+  {
+   "id": "(a) NTU-120 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 66.31299372266893,
+    "ci95": [
+     65.65479040442888,
+     66.97119704090899
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-120 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 83.32090210184793,
+    "ci95": [
+     82.5789298439806,
+     84.06287435971527
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-120 | PT-MAP PFR_v7",
+   "kind": "mean",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "part_a",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR_v7",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 86.23204377674331,
+    "ci95": [
+     85.52625515744066,
+     86.93783239604596
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-120 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 88.02970858607232,
+    "ci95": [
+     87.41299044876678,
+     88.64642672337786
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 77.4780514679747,
+    "ci95": [
+     76.45758239169335,
+     78.49852054425604
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 92.36875311011588,
+    "ci95": [
+     91.30170658640299,
+     93.43579963382876
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | PT-MAP PFR_v7",
+   "kind": "mean",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "part_a",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR_v7",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 94.52142721736453,
+    "ci95": [
+     93.74454178148201,
+     95.29831265324705
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) NTU-60 | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 95.99837681571529,
+    "ci95": [
+     95.46823871542497,
+     96.5285149160056
+    ],
+    "K": 120
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 29.418690758293838,
+    "ci95": [
+     28.920545433852585,
+     29.91683608273509
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 29.611719984202214,
+    "ci95": [
+     29.046841942324814,
+     30.176598026079613
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | PT-MAP PFR_v7",
+   "kind": "mean",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "part_a",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR_v7",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 31.21700566087414,
+    "ci95": [
+     30.596938108876884,
+     31.837073212871395
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU s.-t. | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.71108149025803,
+    "ci95": [
+     33.0830143272634,
+     34.339148653252664
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | NN w/o",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "NN"
+    }
+   },
+   "expected": {
+    "mean": 34.90965639810426,
+    "ci95": [
+     34.33565330086354,
+     35.48365949534498
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | PT-MAP w/o",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "none",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 33.570053317535546,
+    "ci95": [
+     32.975525601285604,
+     34.16458103378549
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | PT-MAP PFR_v7",
+   "kind": "mean",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "part_a",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR_v7",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 34.794546471827275,
+    "ci95": [
+     34.214384691549625,
+     35.374708252104924
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(a) PKU off. | PT-MAP PFR",
+   "kind": "mean",
+   "csv": "per_draw/main.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 38.67092877830437,
+    "ci95": [
+     38.063553722086525,
+     39.27830383452222
+    ],
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU avg. | PT-MAP | PFR - PFR_v1",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_b",
+     "setting": "pkummd2",
+     "method": "PFR_v1",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "average_differences_over": {
+    "encoder": [
+     "ctrgcn_pkummd2_base31",
+     "ctrgcn_official_pkummd2"
+    ]
+   },
+   "expected": {
+    "mean": 0.4076569905213272,
+    "ci95": [
+     0.2483174917369672,
+     0.5669964893056871
+    ],
+    "p": 9.195277970234841e-07,
+    "wins": 157,
+    "losses": 83,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU avg. | PT-MAP | PFR - PFR_v2",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_b",
+     "setting": "pkummd2",
+     "method": "PFR_v2",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "average_differences_over": {
+    "encoder": [
+     "ctrgcn_pkummd2_base31",
+     "ctrgcn_official_pkummd2"
+    ]
+   },
+   "expected": {
+    "mean": 0.13086657451290168,
+    "ci95": [
+     0.05224746601279051,
+     0.20948568301301285
+    ],
+    "p": 0.0011965364462460015,
+    "wins": 141,
+    "losses": 99,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU avg. | PT-MAP | PFR - PFR_v3",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_b",
+     "setting": "pkummd2",
+     "method": "PFR_v3",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "average_differences_over": {
+    "encoder": [
+     "ctrgcn_pkummd2_base31",
+     "ctrgcn_official_pkummd2"
+    ]
+   },
+   "expected": {
+    "mean": 0.12753422854133767,
+    "ci95": [
+     0.05112559299495498,
+     0.20394286408772036
+    ],
+    "p": 0.001160747237430751,
+    "wins": 145,
+    "losses": 95,
+    "K": 240
+   }
+  },
+  {
+   "id": "(b) PKU avg. | PT-MAP | PFR - PFR_v4",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_b",
+     "setting": "pkummd2",
+     "method": "PFR_v4",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "average_differences_over": {
+    "encoder": [
+     "ctrgcn_pkummd2_base31",
+     "ctrgcn_official_pkummd2"
+    ]
+   },
+   "expected": {
+    "mean": -0.045500921537651305,
+    "ci95": [
+     -0.07482844298619734,
+     -0.016173400089105266
+    ],
+    "p": 0.0024953030662876654,
+    "wins": 97,
+    "losses": 142,
+    "K": 240
+   }
+  },
+  {
+   "id": "(c) NTU-120 | PT-MAP | PFR - PFR_v5",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_c",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR_v5",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.7765699205341609,
+    "ci95": [
+     0.35829752535980747,
+     1.1948423157085142
+    ],
+    "p": 0.0003564008068825879,
+    "wins": 94,
+    "losses": 26,
+    "K": 120
+   }
+  },
+  {
+   "id": "(c) NTU-60 | PT-MAP | PFR - PFR_v5",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_c",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR_v5",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.4932939977725636,
+    "ci95": [
+     0.05050861889524022,
+     0.9360793766498869
+    ],
+    "p": 0.02930669379391586,
+    "wins": 106,
+    "losses": 13,
+    "K": 120
+   }
+  },
+  {
+   "id": "(c) PKU s.-t. | PT-MAP | PFR - PFR_v5",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_c",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR_v5",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.3836723275408112,
+    "ci95": [
+     0.14115126934598032,
+     0.6261933857356421
+    ],
+    "p": 0.0020542259609442884,
+    "wins": 144,
+    "losses": 95,
+    "K": 240
+   }
+  },
+  {
+   "id": "(c) PKU off. | PT-MAP | PFR - PFR_v5",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_c",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR_v5",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.13247103738809943,
+    "ci95": [
+     -0.08888058983822408,
+     0.3538226646144229
+    ],
+    "p": 0.23959506916837622,
+    "wins": 126,
+    "losses": 114,
+    "K": 240
+   }
+  },
+  {
+   "id": "(c) PKU avg. | PT-MAP | PFR - PFR_v5",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_c",
+     "setting": "pkummd2",
+     "method": "PFR_v5",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "average_differences_over": {
+    "encoder": [
+     "ctrgcn_pkummd2_base31",
+     "ctrgcn_official_pkummd2"
+    ]
+   },
+   "expected": {
+    "mean": 0.2580716824644553,
+    "ci95": [
+     0.09812553977472543,
+     0.4180178251541851
+    ],
+    "p": 0.0016759124099703655,
+    "wins": 140,
+    "losses": 100,
+    "K": 240
+   }
+  },
+  {
+   "id": "(c) NTU-120 | PT-MAP | PFR - PFR_v6",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_c",
+     "setting": "ntu120",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR_v6",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.8162440635726708,
+    "ci95": [
+     0.39015106287827545,
+     1.2423370642670661
+    ],
+    "p": 0.00023525026683034967,
+    "wins": 94,
+    "losses": 26,
+    "K": 120
+   }
+  },
+  {
+   "id": "(c) NTU-60 | PT-MAP | PFR - PFR_v6",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_c",
+     "setting": "ntu60",
+     "encoder": "ctrgcn_official_ntu120",
+     "method": "PFR_v6",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.4383782374825241,
+    "ci95": [
+     0.0013631930690009009,
+     0.8753932818960473
+    ],
+    "p": 0.04930099687191536,
+    "wins": 86,
+    "losses": 31,
+    "K": 120
+   }
+  },
+  {
+   "id": "(c) PKU s.-t. | PT-MAP | PFR - PFR_v6",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_c",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_pkummd2_base31",
+     "method": "PFR_v6",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.35257043180621395,
+    "ci95": [
+     0.13273310314918318,
+     0.5724077604632447
+    ],
+    "p": 0.0017851457716575782,
+    "wins": 137,
+    "losses": 102,
+    "K": 240
+   }
+  },
+  {
+   "id": "(c) PKU off. | PT-MAP | PFR - PFR_v6",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_c",
+     "setting": "pkummd2",
+     "encoder": "ctrgcn_official_pkummd2",
+     "method": "PFR_v6",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "expected": {
+    "mean": 0.13173051606108513,
+    "ci95": [
+     -0.09075544570566105,
+     0.3542164778278313
+    ],
+    "p": 0.2446270909507793,
+    "wins": 121,
+    "losses": 118,
+    "K": 240
+   }
+  },
+  {
+   "id": "(c) PKU avg. | PT-MAP | PFR - PFR_v6",
+   "kind": "paired",
+   "csv": "per_draw/ablation.csv",
+   "draw_sets": [
+    "A",
+    "B"
+   ],
+   "a": {
+    "where": {
+     "block": "main",
+     "setting": "pkummd2",
+     "method": "PFR",
+     "variant": "",
+     "readout": "PT-MAP"
+    },
+    "csv": "per_draw/main.csv"
+   },
+   "b": {
+    "where": {
+     "block": "part_c",
+     "setting": "pkummd2",
+     "method": "PFR_v6",
+     "variant": "",
+     "readout": "PT-MAP"
+    }
+   },
+   "average_differences_over": {
+    "encoder": [
+     "ctrgcn_pkummd2_base31",
+     "ctrgcn_official_pkummd2"
+    ]
+   },
+   "expected": {
+    "mean": 0.24215047393364955,
+    "ci95": [
+     0.09251621013366818,
+     0.39178473773363093
+    ],
+    "p": 0.0016243375112203911,
+    "wins": 141,
+    "losses": 99,
+    "K": 240
+   }
+  }
+ ],
+ "families": [
+  {
+   "name": "(b) leave-one-out, PT-MAP",
+   "members": [
+    "(b) PKU avg. | PT-MAP | PFR - PFR_v1",
+    "(b) PKU avg. | PT-MAP | PFR - PFR_v2",
+    "(b) PKU avg. | PT-MAP | PFR - PFR_v3",
+    "(b) PKU avg. | PT-MAP | PFR - PFR_v4"
+   ],
+   "expected": {
+    "decisions": {
+     "(b) PKU avg. | PT-MAP | PFR - PFR_v1": [
+      3.6781111880939363e-06,
+      "positive"
+     ],
+     "(b) PKU avg. | PT-MAP | PFR - PFR_v2": [
+      0.003482241712292253,
+      "positive"
+     ],
+     "(b) PKU avg. | PT-MAP | PFR - PFR_v3": [
+      0.003482241712292253,
+      "positive"
+     ],
+     "(b) PKU avg. | PT-MAP | PFR - PFR_v4": [
+      0.003482241712292253,
+      "negative"
+     ]
+    },
+    "counts": {
+     "positive": 3,
+     "n.s.": 0,
+     "negative": 1
+    }
+   }
+  },
+  {
+   "name": "(c) PFR_v5 row",
+   "members": [
+    "(c) NTU-120 | PT-MAP | PFR - PFR_v5",
+    "(c) NTU-60 | PT-MAP | PFR - PFR_v5",
+    "(c) PKU s.-t. | PT-MAP | PFR - PFR_v5",
+    "(c) PKU off. | PT-MAP | PFR - PFR_v5"
+   ],
+   "expected": {
+    "decisions": {
+     "(c) NTU-120 | PT-MAP | PFR - PFR_v5": [
+      0.0014256032275303517,
+      "positive"
+     ],
+     "(c) NTU-60 | PT-MAP | PFR - PFR_v5": [
+      0.05861338758783172,
+      "n.s."
+     ],
+     "(c) PKU s.-t. | PT-MAP | PFR - PFR_v5": [
+      0.006162677882832865,
+      "positive"
+     ],
+     "(c) PKU off. | PT-MAP | PFR - PFR_v5": [
+      0.23959506916837622,
+      "n.s."
+     ]
+    },
+    "counts": {
+     "positive": 2,
+     "n.s.": 2,
+     "negative": 0
+    }
+   }
+  },
+  {
+   "name": "(c) PFR_v6 row",
+   "members": [
+    "(c) NTU-120 | PT-MAP | PFR - PFR_v6",
+    "(c) NTU-60 | PT-MAP | PFR - PFR_v6",
+    "(c) PKU s.-t. | PT-MAP | PFR - PFR_v6",
+    "(c) PKU off. | PT-MAP | PFR - PFR_v6"
+   ],
+   "expected": {
+    "decisions": {
+     "(c) NTU-120 | PT-MAP | PFR - PFR_v6": [
+      0.0009410010673213987,
+      "positive"
+     ],
+     "(c) NTU-60 | PT-MAP | PFR - PFR_v6": [
+      0.09860199374383072,
+      "n.s."
+     ],
+     "(c) PKU s.-t. | PT-MAP | PFR - PFR_v6": [
+      0.005355437314972735,
+      "positive"
+     ],
+     "(c) PKU off. | PT-MAP | PFR - PFR_v6": [
+      0.2446270909507793,
+      "n.s."
+     ]
+    },
+    "counts": {
+     "positive": 2,
+     "n.s.": 2,
+     "negative": 0
+    }
+   }
+  },
+  {
+   "name": "tested singly: (c) PKU avg. | PT-MAP | PFR - PFR_v5",
+   "members": [
+    "(c) PKU avg. | PT-MAP | PFR - PFR_v5"
+   ],
+   "expected": {
+    "decisions": {
+     "(c) PKU avg. | PT-MAP | PFR - PFR_v5": [
+      0.0016759124099703655,
+      "positive"
+     ]
+    },
+    "counts": {
+     "positive": 1,
+     "n.s.": 0,
+     "negative": 0
+    }
+   }
+  },
+  {
+   "name": "tested singly: (c) PKU avg. | PT-MAP | PFR - PFR_v6",
+   "members": [
+    "(c) PKU avg. | PT-MAP | PFR - PFR_v6"
+   ],
+   "expected": {
+    "decisions": {
+     "(c) PKU avg. | PT-MAP | PFR - PFR_v6": [
+      0.0016243375112203911,
+      "positive"
+     ]
+    },
+    "counts": {
+     "positive": 1,
+     "n.s.": 0,
+     "negative": 0
+    }
+   }
+  }
+ ]
+}

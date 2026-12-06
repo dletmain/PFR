@@ -1,0 +1,6 @@
+# Feature extraction (encoders/), in addition to requirements.txt. Versions of the environment that produced the
+# features of the manuscript: Python 3.10.20, numpy 2.2.6, CUDA 13.0, cuDNN 9.20.
+torch==2.13.0
+PyYAML==6.0.3
+# imported by the modules of the pinned SkeletonX checkout
+matplotlib==3.10.9
